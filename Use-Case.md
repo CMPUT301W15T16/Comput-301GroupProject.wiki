@@ -1,5 +1,5 @@
 Comput 301
-Planning
+Planning Chris Lin
 User Case Name: Travel Expense Tracking and Approval
 
 Participating Actors: expense Users
