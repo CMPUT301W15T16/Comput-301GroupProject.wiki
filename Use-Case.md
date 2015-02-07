@@ -14,6 +14,7 @@ Precondition: Users knows claim name, date, expense items, amount, details of th
 Post condition: on finished adding, claims and expenses shows on lists ready to be approved, submitted, returned and the data is saved
 
 Basic flow:
+
 1: System prompts claim list 
 
 2: user add a claim
