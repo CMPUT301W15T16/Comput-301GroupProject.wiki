@@ -15,12 +15,19 @@ Post condition: on finished adding, claims and expenses shows on lists ready to 
 
 Basic flow:
 1: System prompts claim list 
+
 2: user add a claim
+
 3: User input name, start date, end date 
+
 4: claim created, System adds and save the claim to the list, sorted by date
+
 5: user create expense items for the claim
+
 6: User input expense name, destinations, currency selection, amount, reasons, date
+
 7: System adds expenses onto expense list within the claim
+
 8:User edits and submit for approval
 
 
