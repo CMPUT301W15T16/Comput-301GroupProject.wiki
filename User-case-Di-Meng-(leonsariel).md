@@ -9,9 +9,9 @@
 * addExpense
 * deleteExpense
 * editExpense
-* addFlag
+* addEditFlag
 * deleteFlag
-* editFlag
+
 * **Functions for communication between approver and user**
 * userSubmit
 * approverSubmit
@@ -176,4 +176,14 @@ Basic Flow 1| System displays add claimView |
 2| User check the checkbox for flags and give a name to it
 3| User hit add/edit and return to the claimList|
 Exception | |
- 
+##### Use Case 5: deleteFlag
+|||
+|----:|-----|
+|Name | deleteFlag|
+|Actor | User|
+Goal | delete a tag for exist expense| 
+Trigger | User uncheck the checkbox for tags in addExpense View| 
+Precondition | claim have a existed flag| 
+Postcondition | flags been deleted|
+Basic Flow 1| uncheck the check box for flags
+2| hit add/edit button and return to claimList
