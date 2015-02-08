@@ -19,12 +19,6 @@
 * approverComment
 * approverViewClaim
 * userReceiveViewClaim
-UserAddExpense
-* UserAddTag
-* UserDeleteExpense
-* UserDeleteClaim
-* UserEditClaim
-* UserEditExpense
 
 ##### Use Case 1: UserAddClaim
 |||
