@@ -13,4 +13,10 @@
 * addFlag
 * deleteFlag
 * editFlag
-* filterFlag
+* **Functions for communication between approver and user**
+* userSubmit
+* approverSubmit
+* approverReturn
+* approverComment
+* approverViewClaim
+* userReceiveViewClaim
