@@ -181,3 +181,10 @@ Precondition | claim have a existed flag|
 Postcondition | flags been deleted|
 Basic Flow 1| uncheck the check box for flags
 2| hit add/edit button and return to claimList
+##### Use Case: userSubmit
+|||
+|----:|-----|
+|Name | userSubmit|
+|Actor | User|
+Goal | delete a tag for exist expense|
+
