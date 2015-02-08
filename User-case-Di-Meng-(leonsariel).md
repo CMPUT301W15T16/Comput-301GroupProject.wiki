@@ -2,9 +2,8 @@
 * addClaim
 * deleteClaim
 * editClaim
-* addClaimTag
+* addEditClaimTag
 * deleteClaimTag
-* editClaimTag
 * filterClaimTag
 * **Functions for expenses**
 * addExpense
@@ -70,14 +69,14 @@ Basic Flow 1| System turns into add/edit claimview|
 3| User saves and exits edit/add claimview|
 Exception 2| User changes name is empty or duplicated|
 2.1|Systems give warning to user and do nothing with the changes|
-##### Use Case 4: addTag
+##### Use Case 4: addEditTag
 |||
 |----:|-----|
-|Name | addTag|
+|Name | addEditTag|
 |Actor | User|
-Goal | Add a tag to a claim | 
+Goal | Add a tag to a claim or edit an existed tag | 
 Trigger | User select and click the claim in the claimList and check the checkbox for the make new tag in addClaim Veiw| 
-Precondition | User wants to add a tag| 
+Precondition | User wants to add or edit a tag| 
 Postcondition | Tag is saved to claim|
 Basic Flow 1| System displays add tag view |
 2| User enters tag name|
