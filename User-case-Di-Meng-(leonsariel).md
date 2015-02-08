@@ -87,7 +87,7 @@ Exception | |
 1.1| system give warning of empty tag and asked if wants to re-enter a tag or cancel the action.
 1.2| if cancel return to claimList view.
 1.3| if re-enter return to textfield of tag's name.
-##### Use Case 4: deleteTag
+##### Use Case 5: deleteTag
 |||
 |----:|-----|
 |Name | deleteTag|
@@ -99,7 +99,7 @@ Postcondition | tags been deleted|
 Basic Flow 1| uncheck the check box for tags
 2| hit add/edit button and return to claimList
 
-##### Use Case 4: filterTag
+##### Use Case 6: filterTag
 |||
 |----:|-----|
 |Name | filterTag|
@@ -119,7 +119,7 @@ Exception | |
 1.3| if re-enter return to textfield of tag's name.
 
 
-##### Use Case 4:addExpense
+##### Use Case 7:addExpense
 |||
 |----:|-----|
 |Name | addExpense|
@@ -136,7 +136,7 @@ Exception 2| Expense duplicated|
 2.1| System warning user to change a name or exit|
 2.2| Expense name is empty|
 2.3|System warning user to add a name or exit|
-##### Use Case 5: UserDeleteExpense
+##### Use Case 8: UserDeleteExpense
 |||
 |----:|-----|
 |Name | UserDeleteExpense|
@@ -148,7 +148,7 @@ Postcondition | Expense is deleted from claim|
 Basic Flow 1| User selects the expense to be deleted|
 2| System deletes expense and displays new expense list|
 Exception | |
-##### Use Case 6: editExpense
+##### Use Case 9: editExpense
 |||
 |----:|-----|
 |Name | editExpense|
@@ -163,12 +163,12 @@ Basic Flow 1| System displays edit/add expense view|
 Exception 2| User changes name to be empty or duplicate of another expense|
 2.1|Systems give warning to the user and ask if they wants to re-enter the name or just exit|
  
-##### Use Case 7: addFlag
+##### Use Case 10: addEditFlag
 |||
 |----:|-----|
 |Name | UserAddTag|
 |Actor | User|
-Goal | Add a tag to a claim | 
+Goal | Add and edit a tag to a claim | 
 Trigger | User check the checkbox for flags in addExpense view| 
 Precondition | User have a flag that wants to add| 
 Postcondition | flag is added to expense and return to the expenseList|
