@@ -70,6 +70,24 @@ Basic Flow 1| System turns into add/edit claimview|
 3| User saves and exits edit/add claimview|
 Exception 2| User changes name is empty or duplicated|
 2.1|Systems give warning to user and do nothing with the changes|
+##### Use Case 4: addTag
+|||
+|----:|-----|
+|Name | addTag|
+|Actor | User|
+Goal | Add a tag to a claim | 
+Trigger | User select add tag function| 
+Precondition | User wants to add a tag| 
+Postcondition | Tag is saved to claim|
+Basic Flow 1| System displays add tag view |
+2| User enters tag name|
+3| User hit add tag|
+4| System displays claim with tag|
+Exception | |
+1|user enter empty tag name and
+1.1| system give warning of empty tag and asked if wants to re-enter a tag or cancel the action.
+1.2| if cancel return to claimList view.
+1.3| if re-enter return to textfield of tag's name.
 ##### Use Case 4: UserAddExpense
 |||
 |----:|-----|
@@ -114,17 +132,3 @@ Basic Flow 1| System displays edit/add expense view|
 Exception 2| User changes name to be blank or duplicate of another expense|
 2.1|Systems undo's changes and prompts user to enter new claim name|
  
-##### Use Case 7: UserAddTag
-|||
-|----:|-----|
-|Name | UserAddTag|
-|Actor | User|
-Goal | Add a tag to a claim | 
-Trigger | User select add tag function| 
-Precondition | User wants to add a tag| 
-Postcondition | Tag is added to claim|
-Basic Flow 1| System displays add tag view |
-2| User selects tag from list of current or enters new tag name|
-3| User selects add tag|
-4| System displays claim with tag|
-Exception | |
