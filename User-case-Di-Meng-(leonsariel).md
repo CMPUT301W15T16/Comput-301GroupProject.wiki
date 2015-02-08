@@ -41,36 +41,35 @@ Basic Flow 1| System displays add claim view|
 3|User finished and hit addtoList button and return to the claimlist|
 Exception 1|reduplicative claims(have the same name)|
 1| Warning user to change a name|
-##### Use Case 2: UserDeleteClaim
+##### Use Case 2: deleteClaim
 |||
 |----:|-----|
-|Name | UserDeleteClaim|
+|Name | deleteClaim|
 |Actor | User|
-Goal | Delete a claim from current claim list | 
-Trigger | User select delete claim| 
+Goal | Delete a claim fromclaim list | 
+Trigger | User long click the claim in claimList| 
 Precondition | Claim exists| 
 Postcondition | Claim is deleted from list|
-Basic Flow 1| Claim is selected to be deleted by user|
-2| System displays new list after deletion|
+Basic Flow 1| Claim in ClaimList is been long-clicked |
+2| System pop out a dialog to ask if user wants to delete a claim|
+3| user click delete
+4| back to the claimList and delete the claimList
 Exception 1||
+1| user clicked cancel in the dialog and system do nothing
 ##### Use Case 3: UserEditClaim
 |||
 |----:|-----|
-|Name | UserEditClaim|
+|Name | editClaim|
 |Actor | User|
-Goal | Edit a claim from current claim list | 
-Trigger | User selects edit claim| 
-Precondition | User knows what they want to change, and claim is editable| 
-Postcondition | User changes are made to the claim|
-Basic Flow 1| System displays edit/add claim view|
-2| User chooses to either make a change or not to make a change|
-3| User exits edit/add claim view|
-Exception 2| User changes name to be blank or duplicate of another claim|
-2.1|Systems undo's changes and prompts user to enter new claim name|
-2.2|User changes claim end-date to be before claim start date|
-2.3|System undo's changes and prompts user to enter new end-date or start date|
-2.4|User changes claim start-date to be after claim end date|
-2.5|System undo's changes and prompts user to enter new end-date or start date|
+Goal | Edit a claim from claimList | 
+Trigger | User clicked claim in claimList| 
+Precondition | claims existed and not been approved| 
+Postcondition | the changed claim return to the claimList|
+Basic Flow 1| System turns into add/edit claimview|
+2| User make their changes|
+3| User saves and exits edit/add claimview|
+Exception 2| User changes name is empty or duplicated|
+2.1|Systems give warning to user and do nothing with the changes|
 ##### Use Case 4: UserAddExpense
 |||
 |----:|-----|
