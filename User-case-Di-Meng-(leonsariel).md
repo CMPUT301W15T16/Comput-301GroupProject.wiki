@@ -186,5 +186,9 @@ Basic Flow 1| uncheck the check box for flags
 |----:|-----|
 |Name | userSubmit|
 |Actor | User|
-Goal | delete a tag for exist expense|
-
+Goal |submit the claim |
+Trigger | User click on the submit button| 
+Precondition | User finished editing claims and expenses and ready to be submitted|
+Postcondition | claim submitted|
+Basic Flow 1| User click on the particular claim that they want to submit
+2| hit submit button and system prompts submission of the claim
