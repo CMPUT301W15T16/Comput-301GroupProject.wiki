@@ -76,7 +76,7 @@ Exception 2| User changes name is empty or duplicated|
 |Name | addTag|
 |Actor | User|
 Goal | Add a tag to a claim | 
-Trigger | User select add tag function| 
+Trigger | User select and click the claim in the claimList and check the checkbox for the make new tag in addClaim Veiw| 
 Precondition | User wants to add a tag| 
 Postcondition | Tag is saved to claim|
 Basic Flow 1| System displays add tag view |
@@ -88,6 +88,17 @@ Exception | |
 1.1| system give warning of empty tag and asked if wants to re-enter a tag or cancel the action.
 1.2| if cancel return to claimList view.
 1.3| if re-enter return to textfield of tag's name.
+##### Use Case 4: deleteTag
+|||
+|----:|-----|
+|Name | deleteTag|
+|Actor | User|
+Goal | delete a tag for exist claim | 
+Trigger | User uncheck the checkbox for tags in addClaim View| 
+Precondition | claim have a existed tag| 
+Postcondition | tags been deleted|
+Basic Flow 1| uncheck the check box for tags
+2| hit add/edit button and return to claimList
 ##### Use Case 4: UserAddExpense
 |||
 |----:|-----|
