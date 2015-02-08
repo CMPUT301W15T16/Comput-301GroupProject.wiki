@@ -98,23 +98,31 @@ Precondition | claim have a existed tag|
 Postcondition | tags been deleted|
 Basic Flow 1| uncheck the check box for tags
 2| hit add/edit button and return to claimList
-##### Use Case 4: UserAddExpense
+
+
+
+
+
+
+
+
+##### Use Case 4:addExpense
 |||
 |----:|-----|
-|Name | UserAddExpense|
+|Name | addExpense|
 |Actor | User|
-Goal | Add a expense item to a claim | 
-Trigger | User selects add expense| 
-Precondition | User has a expense to add, claim exists and claim is in editable status| 
+Goal | Add an expense item to a claim | 
+Trigger | User hit add expense| 
+Precondition | claim is editable(not on submit status)| 
 Postcondition | Expense is added to claim|
-Basic Flow 1| System displays add/edit expense view|
+Basic Flow 1| System displays add/edit expenseView|
 2| User enters expense information|
 3| User chooses to exit add/edit expense view|
-4| System displays updated expense list|
-Exception 2| Expense name already exists |
-2.1| System prompts user to change name|
-2.2| Expense name is left blank|
-2.3|System prompts user to input expense name|
+4| System back to expense list and display it|
+Exception 2| Expense duplicated|
+2.1| System warning user to change a name or exit|
+2.2| Expense name is empty|
+2.3|System warning user to add a name or exit|
 ##### Use Case 5: UserDeleteExpense
 |||
 |----:|-----|
