@@ -1,11 +1,7 @@
-Di Meng
-
-#### userflag example
-|||
-|----:|----|
-|Name | userRemove Tag |
-
-hello
-
-
-
+*Functions for Claims: 
+    *addClaim
+    *deleteClaim
+    *editClaim
+    *addClaimTag
+    *deleteClaimTag
+    *editClaimTag
