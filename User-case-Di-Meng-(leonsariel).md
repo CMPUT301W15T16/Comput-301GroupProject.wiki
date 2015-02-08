@@ -99,11 +99,24 @@ Postcondition | tags been deleted|
 Basic Flow 1| uncheck the check box for tags
 2| hit add/edit button and return to claimList
 
-
-
-
-
-
+##### Use Case 4: filterTag
+|||
+|----:|-----|
+|Name | filterTag|
+|Actor | User|
+Goal | filter out the claims with specific tags | 
+Trigger | user click filter in the menu and filter out the claims that have requiring tags| 
+Precondition |the claim list is not empty and at least one of it have a tag| 
+Postcondition | filter out the claims with right tags|
+Basic Flow 1| System displays filter tagsview |
+2| User enters filter requiment|
+3| User hit filter|
+4| System displays claim with required tag|
+Exception | |
+1|user enter empty tag requirements 
+1.1| system give warning of empty requirement and asked if wants to re-enter a requirement or cancel the action.
+1.2| if cancel return to claimList view.
+1.3| if re-enter return to textfield of tag's name.
 
 
 ##### Use Case 4:addExpense
@@ -135,18 +148,32 @@ Postcondition | Expense is deleted from claim|
 Basic Flow 1| User selects the expense to be deleted|
 2| System deletes expense and displays new expense list|
 Exception | |
-##### Use Case 6: UserEditExpense
+##### Use Case 6: editExpense
 |||
 |----:|-----|
-|Name | UserEditExpense|
+|Name | editExpense|
 |Actor | User|
-Goal | Edit a expense from current claim | 
+Goal | Edit a expense from selected claim | 
 Trigger | User selects edit expense| 
-Precondition | User knows what they want to change, and claim is editable| 
-Postcondition | User changes are made to the expense|
+Precondition | and claim is editable| 
+Postcondition | save the changed expenses and return to the expenseList|
 Basic Flow 1| System displays edit/add expense view|
-2| User chooses to either make a change or not to make a change|
+2| User start editing the expenses|
 3| User exits edit/add expense view|
-Exception 2| User changes name to be blank or duplicate of another expense|
-2.1|Systems undo's changes and prompts user to enter new claim name|
+Exception 2| User changes name to be empty or duplicate of another expense|
+2.1|Systems give warning to the user and ask if they wants to re-enter the name or just exit|
+ 
+##### Use Case 7: addFlag
+|||
+|----:|-----|
+|Name | UserAddTag|
+|Actor | User|
+Goal | Add a tag to a claim | 
+Trigger | User check the checkbox for flags in addExpense view| 
+Precondition | User have a flag that wants to add| 
+Postcondition | flag is added to expense and return to the expenseList|
+Basic Flow 1| System displays add claimView |
+2| User check the checkbox for flags and give a name to it
+3| User hit add/edit and return to the claimList|
+Exception | |
  
