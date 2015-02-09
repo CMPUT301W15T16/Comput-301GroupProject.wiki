@@ -192,3 +192,14 @@ Precondition | User finished editing claims and expenses and ready to be submitt
 Postcondition | claim submitted|
 Basic Flow 1| User click on the particular claim that they want to submit
 2| hit submit button and system prompts submission of the claim
+##### Use Case: approverSubmit
+|||
+|----:|-----|
+|Name | approverSubmit|
+|Actor | User|
+Goal |Approver approved claim submission from users|
+Trigger | User clicked on the submit button and waiting for approval| 
+Precondition | User submitted his claim that sent to the approver|
+Postcondition | successfully submitted and status change to approved|
+Basic Flow 1| system prompts submitted claim and send it to approver
+2| approver approved the claim and change user's claim status to approved
