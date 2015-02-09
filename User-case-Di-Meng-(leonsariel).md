@@ -196,7 +196,7 @@ Basic Flow 1| User click on the particular claim that they want to submit
 |||
 |----:|-----|
 |Name | approverSubmit|
-|Actor | User|
+|Actor | approver|
 Goal |Approver approved claim submission from users|
 Trigger | User clicked on the submit button and waiting for approval| 
 Precondition | User submitted his claim that sent to the approver|
@@ -207,7 +207,7 @@ Basic Flow 1| system prompts submitted claim and send it to approver
 |||
 |----:|-----|
 |Name | approverReturn|
-|Actor | User|
+|Actor | approver|
 Goal |Approver disapprove user's claim submission, status change into returned|
 Trigger | User clicked on the submit button and waiting for approval| 
 Precondition | User submitted his claim that sent to the approver|
@@ -218,7 +218,7 @@ Basic Flow 1| system prompts submitted claim and send it to approver
 |||
 |----:|-----|
 |Name | approverComment|
-|Actor | User|
+|Actor | Approver|
 Goal |Approver comments on user's claim submission|
 Trigger | User clicked on the submit button and waiting for approval| 
 Precondition | User submitted his claim that sent to the approver|
@@ -229,7 +229,7 @@ Basic Flow 1| system prompts submitted claim and send it to approver
 |||
 |----:|-----|
 |Name | approverViewClaim|
-|Actor | User|
+|Actor | Approver|
 Goal |Approver viewed on user's claim submission|
 Trigger | User clicked on the submit button and waiting for approval| 
 Precondition | User submitted his claim that sent to the approver|
