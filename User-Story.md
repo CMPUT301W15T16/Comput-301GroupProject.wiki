@@ -64,6 +64,10 @@ As a claimant, I want to delete an expense item while changes are allowed.
 
 US04.08.01
 As a claimant, I want the entry of an expense item to have minimal required navigation in the user interface.
-------------------------------------------------------------------------------------------------------------
+
+
+
+
+
 Things need to be done for project 5
 the rest of the user story on eclass
