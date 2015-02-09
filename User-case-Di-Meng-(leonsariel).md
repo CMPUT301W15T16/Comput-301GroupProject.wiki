@@ -203,3 +203,14 @@ Precondition | User submitted his claim that sent to the approver|
 Postcondition | successfully submitted and status change to approved|
 Basic Flow 1| system prompts submitted claim and send it to approver
 2| approver approved the claim and change user's claim status to approved
+##### Use Case: approverReturn
+|||
+|----:|-----|
+|Name | approverReturn|
+|Actor | User|
+Goal |Approver disapprove user's claim submission and return the claim to user, status change into returned|
+Trigger | User clicked on the submit button and waiting for approval| 
+Precondition | User submitted his claim that sent to the approver|
+Postcondition |submitted disapproved, claim is returned and status change to returned|
+Basic Flow 1| system prompts submitted claim and send it to approver
+2| approver disapprove the claim, claim is returned to the user
