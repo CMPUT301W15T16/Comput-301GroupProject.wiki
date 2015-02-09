@@ -208,9 +208,44 @@ Basic Flow 1| system prompts submitted claim and send it to approver
 |----:|-----|
 |Name | approverReturn|
 |Actor | User|
-Goal |Approver disapprove user's claim submission and return the claim to user, status change into returned|
+Goal |Approver disapprove user's claim submission, status change into returned|
 Trigger | User clicked on the submit button and waiting for approval| 
 Precondition | User submitted his claim that sent to the approver|
 Postcondition |submitted disapproved, claim is returned and status change to returned|
 Basic Flow 1| system prompts submitted claim and send it to approver
 2| approver disapprove the claim, claim is returned to the user
+##### Use Case: approverComment
+|||
+|----:|-----|
+|Name | approverComment|
+|Actor | User|
+Goal |Approver comments on user's claim submission|
+Trigger | User clicked on the submit button and waiting for approval| 
+Precondition | User submitted his claim that sent to the approver|
+Postcondition |user's claim is sent and waiting for approver's comment|
+Basic Flow 1| system prompts submitted claim and send it to approver
+2| approver comments on the claim
+##### Use Case: approverViewClaim
+|||
+|----:|-----|
+|Name | approverViewClaim|
+|Actor | User|
+Goal |Approver viewed on user's claim submission|
+Trigger | User clicked on the submit button and waiting for approval| 
+Precondition | User submitted his claim that sent to the approver|
+Postcondition |approver has viewed user's claim submission|
+Basic Flow 1| system prompts submitted claim and send it to approver
+2| approver viewed on the claim
+##### Use Case: userRecieveViewClaim
+|||
+|----:|-----|
+|Name | userReceiveViewClaim|
+|Actor | User|
+Goal |user recieved viewclaim after Approver viewed on user's claim submission|
+Trigger | User clicked on the submit button and waiting for approval| 
+Precondition | user submitted his claim, approver reading the viewClaim from user|
+Postcondition |user received viewclaim after approver has viewed and sent the viewedClaim|
+Basic Flow 1| system prompts submitted claim and send it to approver
+2| approver viewed on the claim and sent it back to the user
+3|user received the viewClaim from approver
+
