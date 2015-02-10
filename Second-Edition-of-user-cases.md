@@ -175,3 +175,17 @@ US04.08.01|	As a claimant, I want the entry of an expense item to have minimal r
 1| approver hit selected claim|
 2|system display the item within claim with its information|
 |Exceptions|	There is no expense in the claim and system do nothing|
+##### View Photo of Submitted Claim
+|||
+|----:|-----|
+|Use Case Name|	View Photo of Submitted Claim|
+|User Stories|	US08.05.01|
+|Participating Actors|	approver|
+|Goal|	Allow approver view any attached photographic receipt for an expense item|
+|Trigger|	Approver hit view photo button|
+|Precondition	|There is a photo within the expense|
+|Postcondition|	Approver see the photo|
+|Basic Flow|
+1| approver hit button of see photo|
+2| system diplay the see photo view|
+|Exceptions|There is no photo within the expense and system do nothing|
