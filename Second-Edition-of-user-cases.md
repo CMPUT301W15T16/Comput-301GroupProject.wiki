@@ -1,3 +1,5 @@
+Edited by Tiancheng Shen & Di Meng
+
 ##### Expense Claims / Overall
 |||
 |----:|-----|
@@ -217,12 +219,160 @@ US04.08.01|	As a claimant, I want the entry of an expense item to have minimal r
 |Basic Flow|
 1|Claimant inputs required tag in text field|
 2|Claimant clicks on Search by Tags button|
-
-
-
-
-
-
+##### Add an Expense Item to a Claim
+|||
+|----:|-----|
+|Use Case Name|Add Item|	
+|User Stories|US04.01.01; US04.02.01; US04.03.01; US04.04.01; US04.08.01|
+|Participating Actors|Claimant|
+|Goal|Add an expense item to a claim|
+|Trigger|Enter the claim edit page, then click View/Add Expense button, then click Add Expense button|	
+|Precondition|At least one created claim|	
+|Postcondition|Expense items and details have been added to the claim|
+|Basic Flow|
+1|Claimant long clicks on a claim|
+2|Device shows details of the claim on screen|
+3|Claimant clicks Edit button and enter the edit page|
+4|Claimant clicks View/Add Expense button|
+5|Claimant clicks Add Expense button|
+6|Claimant inputs information of an item|
+7|Claimant clicks Update button|
+|Exception|The claim has been submitted or approved|
+##### View an Expense Item with Details
+|||
+|----:|-----|
+|Use Case Name|View Item|	
+|User Stories|US04.05.01|
+|Participating Actors|Claimant|
+|Goal|View an expense item with details|
+|Trigger|Long click on an expense item|	
+|Precondition|At least one created claim|	
+|Postcondition|Device shows details of the item on screen|
+|Basic Flow|
+1|Claimant long clicks on a claim|
+2|Device shows details of the claim on screen|
+3|Claimant clicks Edit button and enter the edit page|
+4|Claimant clicks View/Add Expense button|
+5|Claimant long clicks on an item|
+6|Device shows details of the item on screen|
+7|Claimant clicks Back Button|
+##### Edit an Expense Item of a Claim
+|||
+|----:|-----|
+|Use Case Name|Edit Item|	
+|User Stories|US04.06.01|
+|Participating Actors|Claimant|
+|Goal|Edit a created expense item|
+|Trigger|Long click on an expense item, then click Edit button|	
+|Precondition|At least one created item|	
+|Postcondition|The content of the item has been updated|
+|Basic Flow|
+1|Claimant long clicks on a claim|
+2|Device shows details of the claim on screen|
+3|Claimant clicks Edit button and enter the edit page|
+4|Claimant clicks View/Add Expense button|
+5|Claimant long clicks on an item|
+6|Device shows details of the item on screen|
+7|Claimant clicks Edit button|
+8|Enter the item edit page and update|
+9|Claimant clicks Update button|
+|Exception|The claim has been submitted or approved|
+##### Delete an Expense Item from an Item List
+|||
+|----:|-----|
+|Use Case Name|Delete Item|	
+|User Stories|US04.07.01|
+|Participating Actors|Claimant|
+|Goal|Delete an expense item from item list|
+|Trigger|Long click on an expense item, then click Edit button, then click Delete button|	
+|Precondition|At least one created item|	
+|Postcondition|The item has been deleted from the item list|
+|Basic Flow|
+1|Claimant long clicks on a claim|
+2|Device shows details of the claim on screen|
+3|Claimant clicks Edit button and enter the edit page|
+4|Claimant clicks View/Add Expense button|
+5|Claimant long clicks on an item|
+6|Device shows details of the item on screen|
+7|Claimant clicks Edit button|
+8|Claimant clicks Delete button|
+|Exception|The claim has been submitted or approved|
+##### View the Expense Item List with Details
+|||
+|----:|-----|
+|Use Case Name|List Item|	
+|User Stories|US05.01.01|
+|Participating Actors|Claimant|
+|Goal|See a list of items with details sorted by entry|
+|Trigger|Enter the claim edit page, then click View/Add Expense button|	
+|Precondition|At least one created item|	
+|Postcondition|See a list of items with details sorted by entry|
+|Basic Flow|
+1|Claimant long clicks on a claim|
+2|Device shows details of the claim on screen|
+3|Claimant clicks Edit button and enter the edit page|
+4|Claimant clicks View/Add Expense button|
+##### Attach a Photo of Receipt to an Expense Item
+|||
+|----:|-----|
+|Use Case Name|Attach Photo|	
+|User Stories|US06.01.01; US06.04.01|
+|Participating Actors|Claimant, Sysadmin|
+|Goal|Attach a photo of receipt to an expense item|
+|Trigger|Enter the item edit page, then click Attach Photo button|	
+|Precondition|At least one created item|	
+|Postcondition|A photo has been attached to an item|
+|Basic Flow|
+1|Claimant long clicks on a claim|
+2|Device shows details of the claim on screen|
+3|Claimant clicks Edit button and enter the edit page|
+4|Claimant clicks View/Add Expense button|
+5|Claimant long clicks on a created item|
+6|Claimant clicks Edit button and enter the item edit page|
+7|Claimant clicks Attach Photo button|
+8|Claimant chooses a photo and upload to the app|
+9|Sysadmin check if the image is under 65536 bytes|
+10|Claimant clicks Update button|
+|Exception|
+1|The claim has been submitted or approved|
+2|The image is above 65536 bytes in size|
+##### View the Photo of the Receipt of the Item
+|||
+|----:|-----|
+|Use Case Name|View Photo|	
+|User Stories|US06.02.01|
+|Participating Actors|Claimant|
+|Goal|View the photo of receipt of an item|
+|Trigger|Long click on an expense item|	
+|Precondition|At least one created item with a photo|	
+|Postcondition|Device shows a photo and other details of an item|
+|Basic Flow|
+1|Claimant long clicks on a claim|
+2|Device shows details of the claim on screen|
+3|Claimant clicks Edit button and enter the edit page|
+4|Claimant clicks View/Add Expense button|
+5|Claimant long clicks on an item|
+6|Device shows details of the item on screen|
+7|Claimant clicks Back Button|
+##### Delete the Photo from the Expense Item
+|||
+|----:|-----|
+|Use Case Name|Delete Photo|	
+|User Stories|US06.03.01|
+|Participating Actors|Claimant|
+|Goal|Delete a photo from a created item|
+|Trigger|Enter item edit page, then click Delete Photo button|	
+|Precondition|At least one created item with a photo|	
+|Postcondition|The photo has been deleted from the item|
+|Basic Flow|
+1|Claimant long clicks on a claim|
+2|Device shows details of the claim on screen|
+3|Claimant clicks Edit button and enter the edit page|
+4|Claimant clicks View/Add Expense button|
+5|Claimant long clicks on a created item|
+6|Claimant clicks Edit button and enter the item edit page|
+7|Claimant clicks Delete Photo button|
+|Exception|The claim has been submitted or approved|
 
 ##### Submit Claim
 |||
