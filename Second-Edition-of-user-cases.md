@@ -138,12 +138,26 @@ US04.08.01|	As a claimant, I want the entry of an expense item to have minimal r
 |Use Case Name|	List Submitted Claim|
 |User Stories|	US08.01.01; US08.02.01|
 |Participating Actors|	Approver|
-|Goal|	List the submitted claims(sorted by start date) and approver are able to see the  the claimant name, the starting date of travel, the destination(s) of travel, the claim status, total currency amounts, and any approver name|
+|Goal|	List the submitted claims(sorted by start date)|
 |Trigger|	Approve received the submited claims|
 |Precondition|	User submit his claims for approving|
-|Postcondition|	Approve can view the submitted cliams(sorted) and its information|
+|Postcondition|	Approve can view the submitted cliams(sorted)|
 |Basic Flow|
 1|System display submitted claim list and approver are able to see it.|
 2|approve select the claim and jump into the claim information view|
 |Exceptions|	User does not send any claim and system do nothing.|
-	
+
+##### View List Submitted Claim
+|||
+|----:|-----|
+|Use Case Name|	View Submitted Claim|
+|User Stories	US08.03.01|
+|Participating Actors|	Approver|
+|Goal	|Approver can see the the claimant name, the starting date of travel, the destination(s) of travel, the claim status, total currency amounts, and any approver name|
+|Trigger|	Approver select and hit the claim in the submitted list|
+|Precondition|	User submit a claim|
+|Postcondition|	Approver see the information of a claim|
+|Basic Flow|	
+1|approver select the claim and hit it|
+2| system jumps into the claim information view|
+|Exceptions|	User does not send any claim and system do nothing.|
