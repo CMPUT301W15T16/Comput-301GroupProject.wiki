@@ -73,3 +73,22 @@ US04.08.01|	As a claimant, I want the entry of an expense item to have minimal r
 |----:|-----|
 |ID|	Description|
 |US09.01.01|	As a claimant, I want to make and work on expense claims and items while offline, and push application and expense information online once I get connectivity.|
+
+
+**the following lists are users cases**
+####################################
+##### Submit Claim
+|||
+|----:|-----|
+|Use Case Name|Submit Claim|	
+|User Stories|	US07.01.01; US07.02.01|
+|Participating Actors	|user|
+|Goal|submit a selected claim to approver in order to approve it, system sends warning if the claim is missing information|
+|Trigger|user hit the submit button for a selected claim|	
+|Precondition| there exist claims and users selected it|	
+|Postcondition| the selected claim sent to approver and waiting for further approve and commonts|
+|Basic Flow|
+1|user hit the submit button|
+2| if claims missing information system send warning to it and ask if he still wants to send it|
+3| the claims sent to approver and waiting for approve|	
+Exceptions	
