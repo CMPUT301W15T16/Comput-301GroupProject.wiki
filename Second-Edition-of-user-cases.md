@@ -231,3 +231,17 @@ User Stories|	US08.08.01|
 1|approver hit approve claim button for selected claim|
 2|system sent the message to user|
 3|User receive the claim with returned status and approver’s name and comments|
+##### Approve Claim
+|||
+|----:|-----|
+|Use Case Name|	Offline Use|
+|User Stories|	US09.01.01|
+|Participating Actors	|user|
+|Goal|	 Allow user make and work on expense claims and items while offline, and push application and expense information online once get connectivity|
+|Trigger|Connected to internet|
+|Precondition|	User have a claims|
+|Postcondition|	User can edit claim offline and able to push the claim to approver once connect to the internet.|
+|Basic Flow|
+1| connect to the internet|
+2| system push the claims and itmes with all information to approver|
+|Exceptions|	There is no claims in the claim list|
