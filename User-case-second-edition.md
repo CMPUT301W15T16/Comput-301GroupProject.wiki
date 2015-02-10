@@ -73,6 +73,7 @@ US04.08.01|	As a claimant, I want the entry of an expense item to have minimal r
 |----:|-----|
 |ID|	Description|
 |US09.01.01|	As a claimant, I want to make and work on expense claims and items while offline, and push application and expense information online once I get connectivity.|
+* the following users cases are written as the first edition*
 * **Functions for Claims**
 * addClaim
 * deleteClaim
