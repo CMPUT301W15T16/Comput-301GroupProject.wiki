@@ -107,6 +107,122 @@ US04.08.01|	As a claimant, I want the entry of an expense item to have minimal r
 1|Claimant long clicks on a claim|
 2|Device shows details of the claim on screen|
 3|Claimant clicks Back button|
+##### Edit a Claim
+|||
+|----:|-----|
+|Use Case Name|Edit Claim|	
+|User Stories|US01.04.01|
+|Participating Actors|Claimant|
+|Goal|Edit a created claim|
+|Trigger|Long click on the claim, then click Edit button|	
+|Precondition|At least one created claim, which is not submitted or approved|	
+|Postcondition|The content of the claim has been updated|
+|Basic Flow|
+1|Claimant long clicks on a claim|
+2|Device shows details of the claim on screen|
+3|Claimant clicks Edit button|
+4|Enter the edit page and update|
+5|Claimant clicks Save button|
+|Exceptions|The claim has been submitted or approved|
+##### Delete a Claim
+|||
+|----:|-----|
+|Use Case Name|Delete Claim|	
+|User Stories|US01.05.01|
+|Participating Actors|Claimant|
+|Goal|Delete the claim|
+|Trigger|Enter the edit page, then click Delete button|	
+|Precondition|At least one created claim, which is not submitted or approved|	
+|Postcondition|The claim has been deleted from the claim list|
+|Basic Flow|
+1|Claimant long clicks on a claim|
+2|Device shows details of the claim on screen|
+3|Claimant clicks Edit button and enter the edit page|
+4|Claimant clicks Delete button|
+|Exceptions|The claim has been submitted or approved|
+##### Data Persistence
+|||
+|----:|-----|
+|Use Case Name|Save Claim|	
+|User Stories|US01.06.01|
+|Participating Actors|Claimant|
+|Goal|Data is persistent in the app|
+|Trigger|Claimant restart the app|	
+|Precondition|At least one created claim|	
+|Postcondition|Data is persistent after restart the app|
+|Basic Flow|
+1|Claimant creates at least one claim|
+2|Claimant quits the app|
+3|Claimant clicks the app|
+4|Device shows home page|
+##### View the Claim List
+|||
+|----:|-----|
+|Use Case Name|List Claim|	
+|User Stories|US02.01.01; US02.02.01|
+|Participating Actors|Claimant|
+|Goal|See a list of claims with details sorted by starting date|
+|Trigger|After log on and there is at least one claim|	
+|Precondition|At least one created claim|	
+|Postcondition|See a list of claims with details sorted by starting date|
+|Basic Flow|
+1|Claimant logs on|
+2|Claimant has at least one claim|
+3|Device shows claim list|
+##### Add A Tag for A Claim
+|||
+|----:|-----|
+|Use Case Name|Add Tag|	
+|User Stories|US03.01.01|
+|Participating Actors|Claimant|
+|Goal|Add tag(s) to a created claim|
+|Trigger|Enter the edit page, then click Manage Tag button, then click Add Tag button|	
+|Precondition|At least one created claim|	
+|Postcondition|The claim has tag(s) and it can be seen on claim list and claim details|
+|Basic Flow|
+1|Claimant long clicks on a claim|
+2|Device shows details of the claim on screen|
+3|Claimant clicks Edit button and enter the edit page|
+4|Claimant clicks Manage Tag button|
+5|Claimant clicks Add Tag button|
+6|Claimant inputs an alphanumeric tag|
+7|Claimant clicks Save button|
+##### Manage Tags for A Claim
+|||
+|----:|-----|
+|Use Case Name|Manage Tag|	
+|User Stories|US03.02.01|
+|Participating Actors|Claimant|
+|Goal|List, add, rename, and delete a tag|
+|Trigger|Enter the edit page, then click Manage Tag button|	
+|Precondition|At least one created claim|	
+|Postcondition|Tags can be listed, added, renames, deleted|
+|Basic Flow|
+1|Claimant long clicks on a claim|
+2|Device shows details of the claim on screen|
+3|Claimant clicks Edit button and enter the edit page|
+4|Claimant clicks Manage Tag button|
+5|Claimant chooses the function he wants|
+6|Claimant clicks Save button|
+##### Filter the List of Claims by Tags
+|||
+|----:|-----|
+|Use Case Name|Filter by Tag|	
+|User Stories|US03.03.01|
+|Participating Actors|Claimant|
+|Goal|List all claims with the tags match requirement|
+|Trigger|The Search by Tags button at claim list page|	
+|Precondition|At least one created claim with a tag|	
+|Postcondition|All claims with the tags match requirement have been listed on the claim list|
+|Basic Flow|
+1|Claimant inputs required tag in text field|
+2|Claimant clicks on Search by Tags button|
+
+
+
+
+
+
 
 ##### Submit Claim
 |||
