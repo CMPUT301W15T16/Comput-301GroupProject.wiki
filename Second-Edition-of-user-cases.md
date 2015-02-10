@@ -125,4 +125,10 @@ US04.08.01|	As a claimant, I want the entry of an expense item to have minimal r
 |Trigger|	User view Approver/Comments button|
 |Precondition|	The claims had been approved or returned by approver|
 |Postcondition	|User see the name of approver and comments|
+|Basic Flow|
+1|user hit the see approver and comments button|
+2|system display the approverName/Comments view so user can read it|
+|Exceptions|
+1|the approver did not leave any comments|
+1.1| system just display the name of approver|
 	
