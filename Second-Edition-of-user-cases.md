@@ -91,4 +91,17 @@ US04.08.01|	As a claimant, I want the entry of an expense item to have minimal r
 1|user hit the submit button|
 2| if claims missing information system send warning to it and ask if he still wants to send it|
 3| the claims sent to approver and waiting for approve|	
-Exceptions	
+##### Re-edit Returned Claim
+|||
+|----:|-----|
+|Use Case Name|	Re-edit Returned Claim|
+|User Stories|	US07.03.01|
+|Participating Actors	| user|
+|Goal|	edit the rejected claim|
+|Trigger| the approver reject claim with the status of rejected and user is willing to re-edit claim for further approve|
+|Precondition|	approver reject claim|
+|Postcondition|	the returned claim has been edit|
+|Basic Flow|
+1|user receive the claim with status of returned|
+2|user is able to re-edit the returned claim|	
+	
