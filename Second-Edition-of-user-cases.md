@@ -161,3 +161,17 @@ US04.08.01|	As a claimant, I want the entry of an expense item to have minimal r
 1|approver select the claim and hit it|
 2| system jumps into the claim information view|
 |Exceptions|	User does not send any claim and system do nothing.|
+##### List Items of Submitted Claim
+|||
+|----:|-----|
+|Use Case Name|	List Items of Submitted Claim|
+|User Stories|	US08.04.01|
+|Participating Actors|	Approver|
+|Goal|	List all the expenses within the claim|
+|Trigger|	Approver hit selected claim|
+|Precondition|	Approver have a claim in the claim list|
+|Postcondition|	Approver see the list of expense with its information|
+|Basic Flow|
+1| approver hit selected claim|
+2|system display the item within claim with its information|
+|Exceptions|	There is no expense in the claim and system do nothing|
