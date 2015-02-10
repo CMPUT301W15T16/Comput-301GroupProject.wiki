@@ -77,6 +77,37 @@ US04.08.01|	As a claimant, I want the entry of an expense item to have minimal r
 
 **the following lists are users cases**
 ####################################
+
+##### Add a Claim
+|||
+|----:|-----|
+|Use Case Name|Add Claim|	
+|User Stories|US01.01.01; US01.02.01|
+|Participating Actors|Claimant|
+|Goal|Add a claim includes name, start date, end date, destination, reason, etc.|
+|Trigger|New Claim button|	
+|Precondition| Claimant logged on|	
+|Postcondition| Claim saved and can be saw on claim list|
+|Basic Flow|
+1|Claimant presses New Claim button|
+2|Enter the edit page|
+3|Claimant inputs information of a claim|
+4|Claimant presses Save button|
+##### View a Claim with Details
+|||
+|----:|-----|
+|Use Case Name|View Claim|	
+|User Stories|US01.03.01|
+|Participating Actors|Claimant|
+|Goal|View an expense claim with details|
+|Trigger|Long click on the claim|	
+|Precondition|At least one created claim|	
+|Postcondition|Device shows details of the claim on screen|
+|Basic Flow|
+1|Claimant long clicks on a claim|
+2|Device shows details of the claim on screen|
+3|Claimant clicks Back button|
+
 ##### Submit Claim
 |||
 |----:|-----|
