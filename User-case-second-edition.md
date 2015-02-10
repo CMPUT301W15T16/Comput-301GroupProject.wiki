@@ -9,27 +9,31 @@
 |US01.05.01|	As a claimant, I want to delete an expense claim while changes are allowed.
 |US01.06.01|	As a claimant, I want entered information to be remembered, so that I do not lose data.|
 
-Expense Claims / Listing
-ID	Description
-US02.01.01	As a claimant, I want to list all my expense claims, showing for each claim: the starting date of travel, the destination(s) of travel, the claim status, tags, and total currency amounts.
-US02.02.01	As a claimant, I want the list of expense claims to be sorted by starting date of travel, in order from most recent to oldest, so that ongoing or recent travel expenses are quickly accessible.
-
-Expense Claims / Tags
-ID	Description
-US03.01.01	As a claimant, I want to give an expense claim one or more alphanumeric tags, so that claims can be organized by me into groups.
-US03.02.01	As a claimant, I want to manage my personal use of tags by listing the available tags, adding a tag, renaming a tag, and deleting a tag.
-US03.03.01	As a claimant, I want to filter the list of expense claims by tags, to show only those claims that have at least one tag matching any of a given set of one or more filter tags.
-
-Expense Items / Overall
-ID	Description
-US04.01.01	As a claimant, I want to make one or more expense items for an expense claim, each of which has a date the expense was incurred, a category, a textual description, amount spent, and unit of currency.
-US04.02.01	As a claimant, I want the category for an expense item to be one of air fare, ground transport, vehicle rental, private automobile, fuel, parking, registration, accommodation, meal, or supplies.
-US04.03.01	As a claimant, I want the currency for an expense amount to be one of CAD, USD, EUR, GBP, CHF, JPY, or CNY.
-US04.04.01	As a claimant, I want to manually flag an expense item with an incompleteness indicator, even if all item fields have values, so that I am reminded that the item needs further editing.
-US04.05.01	As a claimant, I want to view an expense item and its details.
-US04.06.01	As a claimant, I want to edit an expense item while changes are allowed.
-US04.07.01	As a claimant, I want to delete an expense item while changes are allowed.
-US04.08.01	As a claimant, I want the entry of an expense item to have minimal required navigation in the user interface.
+##### Expense Claims / Listing
+|||
+|----:|-----|
+|ID|	Description|
+|US02.01.01|	As a claimant, I want to list all my expense claims, showing for each claim: the starting date of |travel, the destination(s) of travel, the claim status, tags, and total currency amounts.|
+|US02.02.01|	As a claimant, I want the list of expense claims to be sorted by starting date of travel, in order from most recent to oldest, so that ongoing or recent travel expenses are quickly accessible.|
+##### Expense Claims / Tags
+|||
+|----:|-----|
+|ID|	Description|
+|US03.01.01|	As a claimant, I want to give an expense claim one or more alphanumeric tags, so that claims can be organized by me into groups.|
+|US03.02.01|	As a claimant, I want to manage my personal use of tags by listing the available tags, adding a tag, renaming a tag, and deleting a tag.|
+|US03.03.01|	As a claimant, I want to filter the list of expense claims by tags, to show only those claims that have at least one tag matching any of a given set of one or more filter tags.|
+##### Expense Items / Overall
+|||
+|----:|-----|
+|ID|	Description|
+|US04.01.01|	As a claimant, I want to make one or more expense items for an expense claim, each of which has a date the expense was incurred, a category, a textual description, amount spent, and unit of currency.|
+|US04.02.01|	As a claimant, I want the category for an expense item to be one of air fare, ground transport, vehicle rental, private automobile, fuel, parking, registration, accommodation, meal, or supplies.|
+|US04.03.01|	As a claimant, I want the currency for an expense amount to be one of CAD, USD, EUR, GBP, CHF, JPY, or CNY.|
+US04.04.01|	As a claimant, I want to manually flag an expense item with an incompleteness indicator, even if all item fields have values, so that I am reminded that the item needs further editing.|
+US04.05.01|As a claimant, I want to view an expense item and its details.|
+US04.06.01|	As a claimant, I want to edit an expense item while changes are allowed.|
+US04.07.01|	As a claimant, I want to delete an expense item while changes are allowed.|
+US04.08.01|	As a claimant, I want the entry of an expense item to have minimal required navigation in the user interface.|
 
 Expense Items / Listing
 ID	Description
@@ -314,4 +318,3 @@ Postcondition |user received viewclaim after approver has viewed and sent the vi
 Basic Flow 1| system prompts submitted claim and send it to approver
 2| approver viewed on the claim and sent it back to the user
 3|user received the viewClaim from approver
-
