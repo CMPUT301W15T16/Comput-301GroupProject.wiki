@@ -203,3 +203,17 @@ US04.08.01|	As a claimant, I want the entry of an expense item to have minimal r
 1|approver hit add comment button|
 2|approver write comments for claims|
 3|approver hit done button and system return to claim list|
+##### Return Claim
+|||
+|----:|-----|
+|Use Case Name|	Return Claim|
+User Stories|	US08.07.01|
+|Participating Actors|	approver|
+|Goal|	return a submitted expense claim that was not approved, denoting the claim status as returned and setting my name as the approver for the expense claim|
+|Trigger|	Approver hit returned claim button|
+|Precondition	|Approver have a claim that wants to return|
+|Postcondition|	User receive the claim with returned status and approver’s name and comments|
+|Basic Flow|
+1|approver hit return claim button for selected claim|
+2|system sent the message to user|
+3|User receive the claim with returned status and approver’s name and comments|
