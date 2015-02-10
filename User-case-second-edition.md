@@ -34,12 +34,11 @@ US04.05.01|As a claimant, I want to view an expense item and its details.|
 US04.06.01|	As a claimant, I want to edit an expense item while changes are allowed.|
 US04.07.01|	As a claimant, I want to delete an expense item while changes are allowed.|
 US04.08.01|	As a claimant, I want the entry of an expense item to have minimal required navigation in the user interface.|
-##### Expense Claims / Tags
+##### Expense Items / Listing
 |||
 |----:|-----|
-Expense Items / Listing
-ID	Description
-US05.01.01	As a claimant, I want to list all the expense items for a claim, in order of entry, showing for each expense item: the date the expense was incurred, the category, the textual description, amount spent, unit of currency, whether there is a photographic receipt, and incompleteness indicator.
+|ID	|Description|
+|US05.01.01	|As a claimant, I want to list all the expense items for a claim, in order of entry, showing for each expense item: the date the expense was incurred, the category, the textual description, amount spent, unit of currency, whether there is a photographic receipt, and incompleteness indicator.|
 ##### Expense Items / Receipts
 |||
 |----:|-----|
@@ -48,29 +47,27 @@ US05.01.01	As a claimant, I want to list all the expense items for a claim, in o
 |US06.02.01|	As a claimant, I want to view any attached photographic receipt for an expense item.|
 |US06.03.01|	As a claimant, I want to delete any attached photographic receipt on an editable expense item, so that unclear images can be re-taken.|
 |US06.04.01|	As a sysadmin, I want each receipt image file to be under 65536 bytes in size.|
-##### Expense Claims / Tags
+##### Expense Claims / Statuses
 |||
 |----:|-----|
-Expense Claims / Statuses
-ID	Description
-US07.01.01	As a claimant, I want to submit an expense claim for approval, denoting the claim status as submitted, with no further changes allowed by me to the claim information (except the tags).
-US07.02.01	As a claimant, I want a visual warning when trying to submit an expense claim when there are fields with missing values or there are any incompleteness indicators on the expense items.
-US07.03.01	As a claimant, I want a submitted expense claim that was not approved to be denoted by a claim status of returned, with further changes allowed by me to the claim information.
-US07.04.01	As a claimant, I want a submitted expense claim that was approved to be denoted by a claim status of approved, with no further changes allowed by me to the claim information (except the tags).
-US07.05.01	As a claimant, I want to see the name of the approver and any comment(s) from the approver on a returned or approved claim.
-##### Expense Claims / Tags
+|ID	|Description|
+|US07.01.01|	As a claimant, I want to submit an expense claim for approval, denoting the claim status as submitted, with no further changes allowed by me to the claim information (except the tags).|
+|US07.02.01|	As a claimant, I want a visual warning when trying to submit an expense claim when there are fields with missing values or there are any incompleteness indicators on the expense items.|
+|US07.03.01|	As a claimant, I want a submitted expense claim that was not approved to be denoted by a claim status of returned, with further changes allowed by me to the claim information.|
+|US07.04.01|	As a claimant, I want a submitted expense claim that was approved to be denoted by a claim status of approved, with no further changes allowed by me to the claim information (except the tags).|
+|US07.05.01|	As a claimant, I want to see the name of the approver and any comment(s) from the approver on a returned or approved claim.|
+##### Expense Claims / Approval
 |||
 |----:|-----|
-Expense Claims / Approval
-ID	Description
-US08.01.01	As an approver, I want to view a list of all the expense claims that were submitted for approval, which have their claim status as submitted, showing for each claim: the claimant name, the starting date of travel, the destination(s) of travel, the claim status, total currency amounts, and any approver name.
-US08.02.01	As an approver, I want the list of submitted expense claims to be sorted by starting date of travel, in order from oldest to most recent, so that older claims are considered first.
-US08.03.01	As an approver, I want to view all the details of a submitted expense claim.
-US08.04.01	As an approver, I want to list all the expense items for a submitted claim, in order of entry, showing for each expense item: the date the expense was incurred, the category, the textual description, amount spent, unit of currency, and whether there is a photographic receipt.
-US08.05.01	As an approver, I want to view any attached photographic receipt for an expense item.
-US08.06.01	As an approver, I want to add a comment to a submitted expense claim, so that I can explain why the claim was returned or provide accounting details for a payment.
-US08.07.01	As an approver, I want to return a submitted expense claim that was not approved, denoting the claim status as returned and setting my name as the approver for the expense claim.
-US08.08.01	As an approver, I want to approve a submitted expense claim that was approved, denoting the claim status as approved and setting my name as the approver for the expense claim.
+|ID|	Description|
+|US08.01.01|As an approver, I want to view a list of all the expense claims that were submitted for approval, which have their claim status as submitted, showing for each claim: the claimant name, the starting date of travel, the destination(s) of travel, the claim status, total currency amounts, and any approver name.|
+|US08.02.01|	As an approver, I want the list of submitted expense claims to be sorted by starting date of travel, in order from oldest to most recent, so that older claims are considered first.
+|US08.03.01|	As an approver, I want to view all the details of a submitted expense claim.|
+|US08.04.01|	As an approver, I want to list all the expense items for a submitted claim, in order of entry, showing for each expense item: the date the expense was incurred, the category, the textual description, amount spent, unit of currency, and whether there is a photographic receipt.|
+|US08.05.01|	As an approver, I want to view any attached photographic receipt for an expense item.|
+|US08.06.01|	As an approver, I want to add a comment to a submitted expense claim, so that I can explain why the claim was returned or provide accounting details for a payment.|
+|US08.07.01|	As an approver, I want to return a submitted expense claim that was not approved, denoting the claim status as returned and setting my name as the approver for the expense claim.|
+|US08.08.01|	As an approver, I want to approve a submitted expense claim that was approved, denoting the claim status as approved and setting my name as the approver for the expense claim.|
 ##### Expense Claims / Offline
 |||
 |----:|-----|
