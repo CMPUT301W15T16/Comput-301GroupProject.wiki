@@ -189,3 +189,17 @@ US04.08.01|	As a claimant, I want the entry of an expense item to have minimal r
 1| approver hit button of see photo|
 2| system diplay the see photo view|
 |Exceptions|There is no photo within the expense and system do nothing|
+##### Add comment
+|||
+|----:|-----|
+|Use Case Name|	Add comment|
+|User Stories|	US08.06.01|
+|Participating Actors|	approver|
+|Goal|	Add comment to the claim for why he approved or returned the claim|
+|Trigger|	Approver hit the add comment button|
+|Precondition|	Approver have a comment that wants to add |
+|Postcondition|	Comment have been add to the claim|
+|Basic Flow|
+1|approver hit add comment button|
+2|approver write comments for claims|
+3|approver hit done button and system return to claim list|
