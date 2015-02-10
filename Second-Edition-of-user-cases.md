@@ -104,4 +104,15 @@ US04.08.01|	As a claimant, I want the entry of an expense item to have minimal r
 |Basic Flow|
 1|user receive the claim with status of returned|
 2|user is able to re-edit the returned claim|	
+##### No-edit Approved Claim
+|||
+|----:|-----|
+|Use Case Name|	No-edit Approved Claim|
+|User Stories|	US07.04.01|
+|Participating Actors	|user|
+|Goal|	Prevent user from changing the approved claims|
+|Trigger|	Claims are being approved|
+|Precondition	|Claims have status of approved|
+|Postcondition|	Nothing changes on the approved claims|
+|Basic Flow|	User hit the edit button for approved claims and system sent warning information and did nothing to it|
 	
