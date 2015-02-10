@@ -115,4 +115,14 @@ US04.08.01|	As a claimant, I want the entry of an expense item to have minimal r
 |Precondition	|Claims have status of approved|
 |Postcondition|	Nothing changes on the approved claims|
 |Basic Flow|	User hit the edit button for approved claims and system sent warning information and did nothing to it|
+##### View Approver and Comment(s)
+|||
+|----:|-----|
+|Use Case Name|	View Approver and Comment(s)|
+|User Stories|	US07.05.01|
+|Participating Actors|	user|
+|Goal|	see the name of the approver and any comment(s) from the approver on a returned or approved claim|
+|Trigger|	User view Approver/Comments button|
+|Precondition|	The claims had been approved or returned by approver|
+|Postcondition	|User see the name of approver and comments|
 	
