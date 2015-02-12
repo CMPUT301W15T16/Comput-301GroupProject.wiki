@@ -1,4 +1,5 @@
-Edited by Tiancheng Shen & Di Meng
+Use Cases are edited by Tiancheng Shen & Di Meng
+Test Cases are edited by Tiancheng Shen & Chris Lin
 
 ##### Expense Claims / Overall
 |||
@@ -94,6 +95,25 @@ Edited by Tiancheng Shen & Di Meng
         
     }
 
+<!-- Use Case 01.06.01 -->
+<a name="01.06.01"></a> 
+### UC 01.06.01 Test Cases:
+    public void SaveClaimTest(){
+	Activity activity = getActivity();
+	Claim claim = new Claim();
+	claim.setName(“A”);
+	claim.setStartDate(new Date(123));
+	claim.setEndDate(new Date(321));
+	claim.setDestination(“B”);
+	claim.setReason(“C”);
+	activity.onDestory();
+	activity.onCreate();
+	assertEquals(“name”, claim.getName(), ”A”);
+	assertEquals(“start date”, claim.getStartDate(), new Date(123));
+	assertEquals(“end date”, claim.getEndDate(), new Date(321));
+	assertEquals(“destination”, claim.getDestination(), “B”);
+	assertEquals(“reason”, claim.getReason(), “C”);
+    }
 
 ##### Expense Claims / Listing
 |||
@@ -101,6 +121,35 @@ Edited by Tiancheng Shen & Di Meng
 |ID|	Description|
 |US02.01.01|	As a claimant, I want to list all my expense claims, showing for each claim: the starting date of |travel, the destination(s) of travel, the claim status, tags, and total currency amounts.|
 |US02.02.01|	As a claimant, I want the list of expense claims to be sorted by starting date of travel, in order from most recent to oldest, so that ongoing or recent travel expenses are quickly accessible.|
+
+<!-- Use Case 02.01.01 -->
+<a name="02.01.01"></a> 
+### UC 02.01.01 Test Cases:
+    public void ListClaimTest(){
+	ClaimList claimlist = new ClaimList();
+	int claimcount = claimlist.getClaimCount();
+	Claim claim = new Claim();
+	claimlist.addClaim(claim);
+	assertTrue(“List works”, claim.equals(claimlist.getclaim(claimcount));
+    }
+
+<!-- Use Case 02.02.01 -->
+<a name="02.02.01"></a> 
+### UC 02.02.01 Test Cases:
+    public void ListSortTest(){
+	ClaimList claimlist = new ClaimList();
+	int claimcount = claimlist.getClaimCount();
+	if claimcount > 1 {
+	    Date date1 = claimlist.getclaim(0).getStartDate();
+	    Date date2 = claimlist.getclaim(1).getStartDate();
+	    for (int i = 1, i < claimcount, i++) {
+		assertTrue(“Claim sorts right”, date1.before(date2));
+		date1 = date2;
+		date2 = claimlist.getclaim(i).getStartDate();
+	    }
+	}
+    }
+
 ##### Expense Claims / Tags
 |||
 |----:|-----|
@@ -108,6 +157,52 @@ Edited by Tiancheng Shen & Di Meng
 |US03.01.01|	As a claimant, I want to give an expense claim one or more alphanumeric tags, so that claims can be organized by me into groups.|
 |US03.02.01|	As a claimant, I want to manage my personal use of tags by listing the available tags, adding a tag, renaming a tag, and deleting a tag.|
 |US03.03.01|	As a claimant, I want to filter the list of expense claims by tags, to show only those claims that have at least one tag matching any of a given set of one or more filter tags.|
+
+<!-- Use Case 03.01.01 -->
+<a name="03.01.01"></a> 
+### UC 03.01.01 Test Cases:
+    public void AddTagTest() {
+	Claim claim = new Claim();
+	claim.addTag(“A”);
+	assertTrue(“Tag added”, claim.findTag(“A”))
+    }
+
+<!-- Use Case 03.02.01 -->
+<a name="03.02.01"></a> 
+### UC 03.02.01 Test Cases:
+    public void ManageTagTest() {
+	Claim claim = new Claim();
+	
+	claim.addTag(“A”);
+	claim.renameTag(“A”,”B”);
+	assertTrue(“Tag renamed”, claim.findTag(“B”));
+	
+	claim.addTag(“C”);
+	claim.deleteTag(“C”);
+	assertFalse(“Tag deleted”, claim.findTag(“C”));
+
+	TagList taglist = new TagList();
+	int tagcount = taglist.getTagCount();
+	if tagcount > 1 {
+	    String string1 = taglist.gettag(0).getInitial();
+	    String string2 = taglist.gettag(1).getInitial();
+	    for (int i = 1, i < tagcount, i++) {
+		assertTrue(“Tag sorts right”, string1.before(string2));
+		string1 = string2;
+		string2 = taglist.gettag(i).getInitial();
+	    }
+	}
+    }
+
+<!-- Use Case 03.02.01 -->
+<a name="03.02.01"></a> 
+### UC 03.02.01 Test Cases:
+    public void FilterByTagTest(){
+	Claim claim = new Claim();
+	claim.addTag(“A”,”B”);
+	
+    }
+
 ##### Expense Items / Overall
 |||
 |----:|-----|
