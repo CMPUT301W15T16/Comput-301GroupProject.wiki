@@ -76,6 +76,25 @@ Edited by Tiancheng Shen & Di Meng
     }
 
 
+<!-- Use Case 01.01.01 -->
+<a name="01.01.01"></a> 
+### UC 01.01.01 Test Cases:
+    public void deleteClaimTest() {
+        String claimName = "test";
+        Date startDate = new Date(111)
+        Date endDate = new Date(222)
+        Claim claim = new Claim(claimName, startDate, endDate);
+        ClaimList claimList = new ClaimList();
+        claimList.addClaim(claim);
+        assertTrue("claim list size isn's big enough",claimList.size() == 1);
+        assertTrue("",claimList.contains(claim));
+        claimList.deleteClaim(claim);
+        assertTrue("claim list size isn't small enough",claimList.size() == 0);
+        assertFalse("Test Claim still contained?",claimList.contains(claim));
+        
+    }
+
+
 ##### Expense Claims / Listing
 |||
 |----:|-----|
