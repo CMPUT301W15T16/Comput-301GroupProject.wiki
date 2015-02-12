@@ -24,8 +24,9 @@ Edited by Tiancheng Shen & Di Meng
 　　　　　　　　assertTrue("claimName.toString() is not equal", claimName.toString().equals(claim.getName()));
 　　　　　　　　assertTrue("startDate is not equal", startDate.equals(claim.getstartDate()));
 　　　　　　　　assertTrue("endDate is not equal", endDate.equals(claim.getendDate()));
-　　　　　　　　}
 　　　　}
+　　　　
+
 ##### Expense Claims / Listing
 |||
 |----:|-----|
