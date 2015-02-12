@@ -11,6 +11,21 @@ Edited by Tiancheng Shen & Di Meng
 |US01.05.01|	As a claimant, I want to delete an expense claim while changes are allowed.
 |US01.06.01|	As a claimant, I want entered information to be remembered, so that I do not lose data.|
 
+<!-- Use Case 01.01.01 -->
+<a name="01.01.01"></a> 
+### UC 01.01.01 Test Cases:
+ public void TestClaim(){
+		String claimName = "Travel";
+		Date startDate = new Date(111);
+		Date endDate = new Date(222);
+		String description = "Description";
+		Claim claim = new Claim(claimName, startDate, endDate);
+		assertTrue("claimName is not equal", claimName.equals(claim.getName()));
+		assertTrue("claimName.toString() is not equal", claimName.toString().equals(claim.getName()));
+		assertTrue("startDate is not equal", startDate.equals(claim.getstartDate()));
+		assertTrue("endDate is not equal", endDate.equals(claim.getendDate()));
+	}
+}
 ##### Expense Claims / Listing
 |||
 |----:|-----|
