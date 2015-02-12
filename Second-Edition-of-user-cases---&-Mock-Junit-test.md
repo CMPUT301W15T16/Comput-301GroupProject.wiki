@@ -237,6 +237,72 @@ US04.08.01|	As a claimant, I want the entry of an expense item to have minimal r
 |US07.03.01|	As a claimant, I want a submitted expense claim that was not approved to be denoted by a claim status of returned, with further changes allowed by me to the claim information.|
 |US07.04.01|	As a claimant, I want a submitted expense claim that was approved to be denoted by a claim status of approved, with no further changes allowed by me to the claim information (except the tags).|
 |US07.05.01|	As a claimant, I want to see the name of the approver and any comment(s) from the approver on a returned or approved claim.|
+
+<!-- Use Case 07.01.01 -->
+<a name="07.01.01"></a> 
+### UC 07.01.01 Test Cases:
+	public void submitExpenseTest() {
+	//assuming Claim claim already has values in it
+		claim.submit();
+		claim.disableEdit();
+		claim.setCurrentStatus("Submitted");
+	
+		assertTrue("Status not equal to submitted", claim.getCurrentStatus == "Submitted");
+		assertFalse("Changes can still be made", findViewById() instanceof EditText);
+	}
+
+<!-- Use Case 07.02.01 -->
+<a name="07.02.01"></a> 
+### UC 07.02.01 Test Cases:
+	public void missingValuesTest() {
+		if (submit == true){
+			for (int i = 0; i < expenseList.size; i++){
+				if (expenseList.getItem(i) == null){
+					Toast.makeText(this, "Missing values!", Toast.LENGTH_LONG).show();
+			}
+		}
+		}
+		
+		for (int i = 0; i < expenseList.size; i++){
+			assertNotNull("There is an item in expenseList that is null", getItem(i));
+		}
+	}
+
+<!-- Use Case 07.03.01 -->
+<a name="07.03.01"></a> 
+### UC 07.03.01 Test Cases:
+	public void returnedClaimTest() {
+		if (claim.getApproverStatus == "Return"){
+			claim.setCurrentStatus("Returned");
+		}
+		
+		assertTrue("Claim status is not equal to approver's updated status", claim.getCurrentStatus.equals(claim.getApproverStatus));
+		assertTrue("Changes can still not be made", findViewById() instanceof EditText);
+	}
+
+<!-- Use Case 07.04.01 -->
+<a name="07.04.01"></a> 
+### UC 07.04.01 Test Cases:
+	public void approvedClaimTest() {
+		if (claim.getApproverStatus == "Approved"){
+			claim.setCurrentStatus("Approved");
+		}
+		
+		assertTrue("Claim status not updated", claim.getCurrentStatus.equals(claim.getApproverStatus));
+		assertFalse("Still editable", findViewById() instanceof EditText);
+	}
+
+<!-- Use Case 07.05.01 -->
+<a name="07.05.01"></a> 
+### UC 07.05.01 Test Cases:
+	public void approverCommentsTest() {
+		TextView approverName = (TextView) activity.findViewById(R.id.approverName);
+		TextView approverComments = (TextView) activity.findViewById(R.id.approverComments);
+		
+		assertNotNull("ApproverName",approverName);
+		assertNotNull("ApproverComments",approverComments);
+	}
+
 ##### Expense Claims / Approval
 |||
 |----:|-----|
