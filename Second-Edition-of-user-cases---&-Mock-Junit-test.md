@@ -215,7 +215,7 @@ US04.05.01|As a claimant, I want to view an expense item and its details.|
 US04.06.01|	As a claimant, I want to edit an expense item while changes are allowed.|
 US04.07.01|	As a claimant, I want to delete an expense item while changes are allowed.|
 US04.08.01|	As a claimant, I want the entry of an expense item to have minimal required navigation in the user interface.|
-UC 04.01.01 Test Cases:
+###UC 04.01.01 Test Cases:
       
 
 
@@ -269,7 +269,7 @@ UC 04.01.01 Test Cases:
 
 	}
 
-UC 04.02.01 Test Cases:
+###UC 04.02.01 Test Cases:
 
 
     public void testExpenseItems040102(ExpenseItem){
@@ -291,8 +291,8 @@ UC 04.03.01 Test Cases:
 
 
 
-UC 04.04.01 Test Cases:
-###I don't know about this one :(
+###UC 04.04.01 Test Cases:
+I don't know about this one :(
 
 
 UC 04.05.01 Test Cases:
@@ -318,7 +318,7 @@ UC 04.05.01 Test Cases:
 
 
 
-UC 04.06.01 Test Cases:
+###UC 04.06.01 Test Cases:
 
 
 
@@ -349,7 +349,7 @@ UC 04.06.01 Test Cases:
 
 
 
-UC 04.07.01 Test Cases:
+###UC 04.07.01 Test Cases:
 
 
      public void deleteExpenseTest() {
@@ -372,7 +372,7 @@ UC 04.07.01 Test Cases:
 
 
 
-UC 04.08.01 Test Cases:
+###UC 04.08.01 Test Cases:
 ##### Expense Items / Listing
 |||
 |----:|-----|
