@@ -137,11 +137,11 @@ UC 04.07.01 Test Cases:
 
      public void deleteExpenseTest() {
 	  	    Date date1= new Date(111);
-	   Date date2= new Date(222);
-	   String category1 = "aaa";
+	       Date date2= new Date(222);
+	       String category1 = "aaa";
            String text1 = "ccc";	   
-	   int amount1 = 1;
-	   String unit1 ="CAD";
+	       int amount1 = 1;
+	       String unit1 ="CAD";
            Expense expense = new Expense(data1, category1, amount1,unit1,text1);
            ExpenseList expenseList = new ExpenseList();
            expenseList.addExpense(expense);
