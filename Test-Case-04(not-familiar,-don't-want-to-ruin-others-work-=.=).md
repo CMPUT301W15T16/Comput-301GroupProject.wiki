@@ -67,9 +67,9 @@ UC 04.03.01 Test Cases:
 
 
     public void testExpenseItems040103(ExpenseItem){
-	 String[] myStringArray2 = {CAD, USD, EUR, GBP, CHF, JPY, CNY}
-	 assertTrue("out of option", myStringArray2.contains(ExpenseItem.getUnit()));
-	 }
+	      String[] myStringArray2 = {CAD, USD, EUR, GBP, CHF, JPY, CNY}
+	      assertTrue("out of option", myStringArray2.contains(ExpenseItem.getUnit()));
+	    }
 	}
 
 
