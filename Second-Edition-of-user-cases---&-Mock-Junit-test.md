@@ -76,9 +76,9 @@ Edited by Tiancheng Shen & Di Meng
     }
 
 
-<!-- Use Case 01.01.01 -->
-<a name="01.01.01"></a> 
-### UC 01.01.01 Test Cases:
+<!-- Use Case 01.05.01 -->
+<a name="01.05.01"></a> 
+### UC 01.05.01 Test Cases:
     public void deleteClaimTest() {
         String claimName = "test";
         Date startDate = new Date(111)
