@@ -1,5 +1,5 @@
 UC 04.01.01 Test Cases:
-    public void testExpenseItems040101(){
+                       public void testExpenseItems040101(){
 		//Data
 	    Expense expense = Case.newExpense();
 	    Expense expense2 =Case.newExpense();
@@ -47,4 +47,3 @@ UC 04.01.01 Test Cases:
 	    
 
 	}
-	
