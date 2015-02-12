@@ -4,7 +4,7 @@ UC 04.01.01 Test Cases:
 
 
     public void testExpenseItems040101(){
-		//Data
+		//Data initial
 	    Expense expense = Case.newExpense();
 	    Expense expense2 =Case.newExpense();
 	    Date date1= new Date(111);
