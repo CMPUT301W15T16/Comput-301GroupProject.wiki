@@ -136,7 +136,7 @@ UC 04.07.01 Test Cases:
 
 
      public void deleteExpenseTest() {
-	  	    Date date1= new Date(111);
+	  	   Date date1= new Date(111);
 	       Date date2= new Date(222);
 	       String category1 = "aaa";
            String text1 = "ccc";	   
