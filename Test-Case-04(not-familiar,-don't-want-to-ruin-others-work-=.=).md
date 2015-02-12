@@ -63,7 +63,10 @@ UC 04.02.01 Test Cases:
 
 
 UC 04.03.01 Test Cases:
-      public void testExpenseItems040103(ExpenseItem){
+
+
+
+         public void testExpenseItems040103(ExpenseItem){
 		String[] myStringArray2 = {CAD, USD, EUR, GBP, CHF, JPY, CNY}
 		assertTrue("out of option", myStringArray2.contains(ExpenseItem.getUnit()));
 		 }
@@ -76,7 +79,10 @@ UC 04.04.01 Test Cases:
 
 
 UC 04.05.01 Test Cases:
-      public void viewExpenseTest() {
+
+
+
+         public void viewExpenseTest() {
     ExpenseActivity activity = ExpenseActivity();
     TextView expenseName = (TextView) activity.findViewById(R.id.ExpenseName);
     TextView expenseDate = (TextView) activity.findViewById(R.id.ExpenseDate);
