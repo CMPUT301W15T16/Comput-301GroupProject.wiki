@@ -126,28 +126,28 @@ Test Cases are edited by Tiancheng Shen & Chris Lin
 <a name="02.01.01"></a> 
 ### UC 02.01.01 Test Cases:
     public void ListClaimTest(){
-	ClaimList claimlist = new ClaimList();
-	int claimcount = claimlist.getClaimCount();
-	Claim claim = new Claim();
-	claimlist.addClaim(claim);
-	assertTrue(“List works”, claim.equals(claimlist.getclaim(claimcount));
+        ClaimList claimlist = new ClaimList();
+        int claimcount = claimlist.getClaimCount();
+        Claim claim = new Claim();
+        claimlist.addClaim(claim);
+        assertTrue(“List works”, claim.equals(claimlist.getclaim(claimcount));
     }
 
 <!-- Use Case 02.02.01 -->
 <a name="02.02.01"></a> 
 ### UC 02.02.01 Test Cases:
     public void ListSortTest(){
-	ClaimList claimlist = new ClaimList();
-	int claimcount = claimlist.getClaimCount();
-	if claimcount > 1 {
-	    Date date1 = claimlist.getclaim(0).getStartDate();
-	    Date date2 = claimlist.getclaim(1).getStartDate();
-	    for (int i = 1, i < claimcount, i++) {
-		assertTrue(“Claim sorts right”, date1.before(date2));
-		date1 = date2;
-		date2 = claimlist.getclaim(i).getStartDate();
-	    }
-	}
+        ClaimList claimlist = new ClaimList();
+        int claimcount = claimlist.getClaimCount();
+        if claimcount > 1 {
+            Date date1 = claimlist.getclaim(0).getStartDate();
+            Date date2 = claimlist.getclaim(1).getStartDate();
+            for (int i = 1, i < claimcount, i++) {
+                assertTrue(“Claim sorts right”, date1.before(date2));
+                date1 = date2;
+                date2 = claimlist.getclaim(i).getStartDate();
+            }
+        }
     }
 
 ##### Expense Claims / Tags
@@ -162,45 +162,45 @@ Test Cases are edited by Tiancheng Shen & Chris Lin
 <a name="03.01.01"></a> 
 ### UC 03.01.01 Test Cases:
     public void AddTagTest() {
-	Claim claim = new Claim();
-	claim.addTag(“A”);
-	assertTrue(“Tag added”, claim.findTag(“A”))
+        Claim claim = new Claim();
+        claim.addTag(“A”);
+        assertTrue(“Tag added”, claim.findTag(“A”))
     }
 
 <!-- Use Case 03.02.01 -->
 <a name="03.02.01"></a> 
 ### UC 03.02.01 Test Cases:
     public void ManageTagTest() {
-	Claim claim = new Claim();
-	
-	claim.addTag(“A”);
-	claim.renameTag(“A”,”B”);
-	assertTrue(“Tag renamed”, claim.findTag(“B”));
-	
-	claim.addTag(“C”);
-	claim.deleteTag(“C”);
-	assertFalse(“Tag deleted”, claim.findTag(“C”));
+        Claim claim = new Claim();
 
-	TagList taglist = new TagList();
-	int tagcount = taglist.getTagCount();
-	if tagcount > 1 {
-	    String string1 = taglist.gettag(0).getInitial();
-	    String string2 = taglist.gettag(1).getInitial();
-	    for (int i = 1, i < tagcount, i++) {
-		assertTrue(“Tag sorts right”, string1.before(string2));
-		string1 = string2;
-		string2 = taglist.gettag(i).getInitial();
+        claim.addTag(“A”);
+        claim.renameTag(“A”,”B”);
+        assertTrue(“Tag renamed”, claim.findTag(“B”));
+
+        claim.addTag(“C”);
+        claim.deleteTag(“C”);
+        assertFalse(“Tag deleted”, claim.findTag(“C”));
+
+        TagList taglist = new TagList();
+        int tagcount = taglist.getTagCount();
+        if tagcount > 1 {
+            String string1 = taglist.gettag(0).getInitial();
+            String string2 = taglist.gettag(1).getInitial();
+            for (int i = 1, i < tagcount, i++) {
+                assertTrue(“Tag sorts right”, string1.before(string2));
+                string1 = string2;
+                string2 = taglist.gettag(i).getInitial();
 	    }
-	}
+        }
     }
 
 <!-- Use Case 03.02.01 -->
 <a name="03.02.01"></a> 
 ### UC 03.02.01 Test Cases:
     public void FilterByTagTest(){
-	Claim claim = new Claim();
-	claim.addTag(“A”,”B”);
-	
+        Claim claim = new Claim();
+        claim.addTag(“A”,”B”);
+
     }
 
 ##### Expense Items / Overall
