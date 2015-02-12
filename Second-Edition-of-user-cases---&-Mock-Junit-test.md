@@ -24,6 +24,23 @@ Edited by Tiancheng Shen & Di Meng
     　　assertTrue("End date is not equal", endDate.equals(claim.getendDate()));
     }
 　　　　　
+<!-- Use Case 01.02.01 -->
+<a name="01.02.01"></a> 
+### UC 01.02.01 Test Cases:
+    public void AddDestinationTest() {
+        String des = "Destination";
+        String des2 ="Destination2";
+        String reason1 = "reason1";
+        String reason2 = "reason2";
+        Destination destination = new Destination(des,reason1);
+        Destination destination2 = new Destination(des2,reason2);
+        assertTrue("Destination1 is not equal", destination.getDestination.equals(des));
+        assertTrue("Reason1 is not equal", destination.getReason.equals(reason1));
+        assertTrue("Destination2 is not equal", destination.getDestination.equals(des2));
+        assertTrue("Reason2 is not equal", destination.getReason.equals(reason2));
+    　　assertFalse("Two Destinations are equal", destination.equals(destination2));
+    }
+
 
 ##### Expense Claims / Listing
 |||
