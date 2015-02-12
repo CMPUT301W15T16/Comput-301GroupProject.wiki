@@ -75,7 +75,7 @@ UC 04.03.01 Test Cases:
 
 
 UC 04.04.01 Test Cases:
-
+###I don't know about this one :(
 
 
 UC 04.05.01 Test Cases:
@@ -103,6 +103,32 @@ UC 04.05.01 Test Cases:
 
 UC 04.06.01 Test Cases:
 
+
+
+     public void editExpenseTest() {
+            Date date1= new Date(111);
+	    Date date2= new Date(222);
+	    String category1 = "aaa";
+	    String category2 = "bbb";
+	    String text1 = "ccc";
+	    String text2 = "ddd";
+	    int amount1 = 1;
+	    int amount2 = 2;
+	    String unit1 ="CAD";
+	    String unit2= "USD";
+            Expense expense = new Expense(data1, category1, amount1,unit1,text1);
+            expense.setDate(data2);
+            expense.setCategory(category2);
+            expense.setText(amount2);
+            expense.setAmount(unit2);
+            expense.setUnit(text2);
+           
+            assertTrue("Date did not change", date2.equals(expense.getDate()));
+            assertTrue("Category did not change", category2.equals(expense.getStartCategory()));
+            assertTrue("Unit did not change", unit2.equals(expense.getUnit()));
+            assertTrue("Amount did not change", amount2.equals(expense.getAmount()));
+            assertTrue("Description did not change", text2.equals(expense.getDescription()));
+}
 
 
 
