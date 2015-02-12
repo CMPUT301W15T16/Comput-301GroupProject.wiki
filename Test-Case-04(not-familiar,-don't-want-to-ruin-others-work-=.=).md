@@ -67,8 +67,8 @@ UC 04.03.01 Test Cases:
 
 
          public void testExpenseItems040103(ExpenseItem){
-		String[] myStringArray2 = {CAD, USD, EUR, GBP, CHF, JPY, CNY}
-		assertTrue("out of option", myStringArray2.contains(ExpenseItem.getUnit()));
+		   String[] myStringArray2 = {CAD, USD, EUR, GBP, CHF, JPY, CNY}
+		   assertTrue("out of option", myStringArray2.contains(ExpenseItem.getUnit()));
 		 }
 	}
 
@@ -83,20 +83,20 @@ UC 04.05.01 Test Cases:
 
 
          public void viewExpenseTest() {
-    ExpenseActivity activity = ExpenseActivity();
-    TextView expenseName = (TextView) activity.findViewById(R.id.ExpenseName);
-    TextView expenseDate = (TextView) activity.findViewById(R.id.ExpenseDate);
-    TextView expenseCategory = (TextView) activity.findViewById(R.id.ExpenseCategory);
-    TextView expenseAmount = (TextView) activity.findViewById(R.id.ExpenseAmount);
-    TextView expenseDescrption = (TextView) activity.findViewById(R.id.ExpenseDescrption);
-    TextView expenseUnit = (TextView) activity.findViewById(R.id.ExpenseUnit);
-    assertNotNull("activity",activity);
-    assertNotNull("ExpenseName",expenseName);
-    assertNotNull("ExpenseDate",expenseDate);
-    assertNotNull("ExpenseCategory",expenseCategory);
-    assertNotNull("ExpenseAmount",expenseAmount);
-    assertNotNull("ExpenseUnit",expenseUnit);
-    assertNotNull("ExpenseDescrption",expenseDescrption);
+                ExpenseActivity activity = ExpenseActivity();
+                TextView expenseName = (TextView) activity.findViewById(R.id.ExpenseName);
+                TextView expenseDate = (TextView) activity.findViewById(R.id.ExpenseDate);
+                TextView expenseCategory = (TextView) activity.findViewById(R.id.ExpenseCategory);
+                TextView expenseAmount = (TextView) activity.findViewById(R.id.ExpenseAmount);
+                TextView expenseDescrption = (TextView) activity.findViewById(R.id.ExpenseDescrption);
+                TextView expenseUnit = (TextView) activity.findViewById(R.id.ExpenseUnit);
+                assertNotNull("activity",activity);
+                assertNotNull("ExpenseName",expenseName);
+                assertNotNull("ExpenseDate",expenseDate);
+                assertNotNull("ExpenseCategory",expenseCategory);
+                assertNotNull("ExpenseAmount",expenseAmount);
+                assertNotNull("ExpenseUnit",expenseUnit);
+                assertNotNull("ExpenseDescrption",expenseDescrption);
 }
 
 
