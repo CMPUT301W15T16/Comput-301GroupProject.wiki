@@ -194,9 +194,9 @@ Test Cases are edited by Tiancheng Shen & Chris Lin
         }
     }
 
-<!-- Use Case 03.02.01 -->
-<a name="03.02.01"></a> 
-### UC 03.02.01 Test Cases:
+<!-- Use Case 03.03.01 -->
+<a name="03.03.01"></a> 
+### UC 03.03.01 Test Cases:
     public void FilterByTagTest(){
         Claim claim = new Claim();
         claim.addTag(“A”,”B”);
