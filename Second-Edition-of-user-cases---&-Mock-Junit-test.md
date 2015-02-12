@@ -99,20 +99,20 @@ Test Cases are edited by Tiancheng Shen & Chris Lin
 <a name="01.06.01"></a> 
 ### UC 01.06.01 Test Cases:
     public void SaveClaimTest(){
-	Activity activity = getActivity();
-	Claim claim = new Claim();
-	claim.setName(“A”);
-	claim.setStartDate(new Date(123));
-	claim.setEndDate(new Date(321));
-	claim.setDestination(“B”);
-	claim.setReason(“C”);
-	activity.onDestory();
-	activity.onCreate();
-	assertEquals(“name”, claim.getName(), ”A”);
-	assertEquals(“start date”, claim.getStartDate(), new Date(123));
-	assertEquals(“end date”, claim.getEndDate(), new Date(321));
-	assertEquals(“destination”, claim.getDestination(), “B”);
-	assertEquals(“reason”, claim.getReason(), “C”);
+        Activity activity = getActivity();
+        Claim claim = new Claim();
+        claim.setName(“A”);
+        claim.setStartDate(new Date(123));
+        claim.setEndDate(new Date(321));
+        claim.setDestination(“B”);
+        claim.setReason(“C”);
+        activity.onDestory();
+        activity.onCreate();
+        assertEquals(“name”, claim.getName(), ”A”);
+        assertEquals(“start date”, claim.getStartDate(), new Date(123));
+        assertEquals(“end date”, claim.getEndDate(), new Date(321));
+        assertEquals(“destination”, claim.getDestination(), “B”);
+        assertEquals(“reason”, claim.getReason(), “C”);
     }
 
 ##### Expense Claims / Listing
