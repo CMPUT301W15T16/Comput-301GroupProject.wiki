@@ -52,7 +52,7 @@ UC 04.01.01 Test Cases:
 
 	}
 
-UC 04.01.02 Test Cases:
+UC 04.02.01 Test Cases:
 
 
     public void testExpenseItems040102(ExpenseItem){
