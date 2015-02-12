@@ -279,7 +279,7 @@ US04.08.01|	As a claimant, I want the entry of an expense item to have minimal r
 	}
 
 
-UC 04.03.01 Test Cases:
+###UC 04.03.01 Test Cases:
 
 
 
@@ -295,7 +295,7 @@ UC 04.03.01 Test Cases:
 I don't know about this one :(
 
 
-UC 04.05.01 Test Cases:
+###UC 04.05.01 Test Cases:
 
 
 
