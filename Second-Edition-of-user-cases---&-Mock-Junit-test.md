@@ -1,5 +1,5 @@
 Use Cases are edited by Tiancheng Shen & Di Meng.
-Test Cases are edited by Tiancheng Shen & Chris Lin.
+Test Cases are edited by Tiancheng Shen, Chris Lin & Yeni Adeyemo (omoyeni).
 
 ##### Expense Claims / Overall
 |||
