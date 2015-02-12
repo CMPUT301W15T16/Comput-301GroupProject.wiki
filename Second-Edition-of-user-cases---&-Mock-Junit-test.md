@@ -51,11 +51,31 @@ Edited by Tiancheng Shen & Di Meng
         TextView startDate = (TextView) activity.findViewById(R.id.StartDate);
         TextView endDate = (TextView) activity.findViewById(R.id.EndDate);
         assertNotNull("activity",activity);
-	assertNotNull("ClaimName",claimName);
+        assertNotNull("ClaimName",claimName);
         assertNotNull("StartDate",startDate);
         assertNotNull("EndDate",endDate);
     }
 　　　　　
+<!-- Use Case 01.04.01 -->
+<a name="01.04.01"></a> 
+### UC 01.04.01 Test Cases:
+    public void editClaimTest() {
+        String claimName = "test";
+        Date startDate = new Date(111);
+        Date endDate = new Date(222);
+        String editName ="different";
+        Date diffStart = new Date(333);
+        Date diffEnd = new Date(444);
+        Claim claim = new Claim(claimName, startDate, endDate);
+        claim.setName(editName);
+        claim.setStartDate(diffStart);
+        claim.setEndDate(diffEnd);
+        assertTrue("Name did not change", claimName.equals(claim.getName()));
+        assertTrue("startDate did not change", startDate.equals(claim.getStartDate()));
+        assertTrue("endDate did not change", endDate.equals(claim.getEndDate()));
+    }
+
+
 ##### Expense Claims / Listing
 |||
 |----:|-----|
