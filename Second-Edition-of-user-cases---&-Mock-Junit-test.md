@@ -42,6 +42,20 @@ Edited by Tiancheng Shen & Di Meng
     }
 
 
+<!-- Use Case 01.03.01 -->
+<a name="01.03.01"></a> 
+### UC 01.03.01 Test Cases:
+    public void viewClaimTest() {
+        ClaimActivity activity = claimActivity();
+        TextView claimName = (TextView) activity.findViewById(R.id.ClaimName);
+        TextView startDate = (TextView) activity.findViewById(R.id.StartDate);
+        TextView endDate = (TextView) activity.findViewById(R.id.EndDate);
+        assertNotNull("activity",activity);
+	assertNotNull("ClaimName",claimName);
+        assertNotNull("StartDate",startDate);
+        assertNotNull("EndDate",endDate);
+    }
+　　　　　
 ##### Expense Claims / Listing
 |||
 |----:|-----|
