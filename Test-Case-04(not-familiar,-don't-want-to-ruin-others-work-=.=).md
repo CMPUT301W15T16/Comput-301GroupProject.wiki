@@ -55,8 +55,8 @@ UC 04.01.01 Test Cases:
 UC 04.01.02 Test Cases:
 
 
-    public void testExpenseItems040102(){
+    public void testExpenseItems040102(ExpenseItem){
 		String[] myStringArray = {"air fare", "ground transport", "vehicle rental", "private automobile", "fuel", "parking", "registration", "accommodation", "meal","supplies"}
-		assertTrue("out of option", myStringArray.contains(Case.getExpenseCategory()));
+		assertTrue("out of option", myStringArray.contains(ExpenseItem.getCategory()));
 		 }
 	}
