@@ -5,7 +5,7 @@ Edited by Tiancheng Shen & Di Meng
 |----:|-----|
 |ID|Description|
 |US01.01.01|As a claimant, I want make an expense claim that records my name, a starting date of travel, and an ending date of travel.|
-|US01.02.01|	As a claimant, I want an expense claim to record one or more destinations of travel and an |associated reason for travel to each destination.|
+|US01.02.01|	As a claimant, I want an expense claim to record one or more destinations of travel and an　associated reason for travel to each destination.|
 |US01.03.01|	As a claimant, I want to view an expense claim and its details.|
 |US01.04.01|	As a claimant, I want to edit an expense claim while changes are allowed.|
 |US01.05.01|	As a claimant, I want to delete an expense claim while changes are allowed.
