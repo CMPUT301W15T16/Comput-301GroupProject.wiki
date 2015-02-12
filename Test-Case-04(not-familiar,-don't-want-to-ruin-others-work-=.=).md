@@ -135,18 +135,21 @@ UC 04.06.01 Test Cases:
 UC 04.07.01 Test Cases:
 
 
-     public void deleteClaimTest() {
-    String claimName = "test";
-    Date startDate = new Date(111)
-    Date endDate = new Date(222)
-    Claim claim = new Claim(claimName, startDate, endDate);
-    ClaimList claimList = new ClaimList();
-    claimList.addClaim(claim);
-    assertTrue("claim list size isn's big enough",claimList.size() == 1);
-    assertTrue("",claimList.contains(claim));
-    claimList.deleteClaim(claim);
-    assertTrue("claim list size isn't small enough",claimList.size() == 0);
-    assertFalse("Test Claim still contained?",claimList.contains(claim));
+     public void deleteExpenseTest() {
+	  	    Date date1= new Date(111);
+	   Date date2= new Date(222);
+	   String category1 = "aaa";
+           String text1 = "ccc";	   
+	   int amount1 = 1;
+	   String unit1 ="CAD";
+           Expense expense = new Expense(data1, category1, amount1,unit1,text1);
+           ExpenseList expenseList = new ExpenseList();
+           expenseList.addExpense(expense);
+           assertTrue("expense list size isn's big enough",expenseList.size() == 1);
+           assertTrue("not created",expenseList.contains(expense));
+           claimList.deleteExpense(expense);
+           assertTrue("Expense list size isn't small enough",expenseList.size() == 0);
+           assertFalse("Test Expense still contained?",expenseList.contains(expense));
 
 }
 
