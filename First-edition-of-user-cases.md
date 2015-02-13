@@ -1,3 +1,5 @@
+ Edit by Di Meng
+
 * **Functions for Claims**
 * addClaim
 * deleteClaim
