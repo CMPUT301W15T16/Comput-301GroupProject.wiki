@@ -20,3 +20,5 @@ Modified by Tiancheng Shen.
 ##Expense Item
 -A specific cost recorded with category, date, amount with specified  **Currency**, description and an optional receipt photo 
  
+##Claim Status
+-Indicates the status of a claim. It includes "Submitted", which cannot be edited by **claimant**; "Returned", which can be edited by **claimant**, and "Approved", which cannot be edited by **claimant**. All statuses are decided by **approver** after submitted by **claimant**.
