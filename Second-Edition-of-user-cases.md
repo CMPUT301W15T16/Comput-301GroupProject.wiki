@@ -1,4 +1,4 @@
-Use Cases are edited by Tiancheng Shen & Di Meng.
+The following part is edited by Tiancheng Shen until "Submit Claim"
 
 ##### Expense Claims / Overall
 |||
@@ -380,6 +380,8 @@ US04.08.01|	As a claimant, I want the entry of an expense item to have minimal r
 6|Claimant clicks Edit button and enter the item edit page|
 7|Claimant clicks Delete Photo button|
 |Exception|The claim has been submitted or approved|
+
+The following part is edited by Di Meng
 
 ##### Submit Claim
 |||
