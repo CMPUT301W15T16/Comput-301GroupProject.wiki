@@ -1,5 +1,4 @@
 Use Cases are edited by Tiancheng Shen & Di Meng.
-Test Cases are edited by Tiancheng Shen, Chris Lin,Qi Tan& Yeni Adeyemo (omoyeni).
 
 ##### Expense Claims / Overall
 |||
@@ -12,143 +11,12 @@ Test Cases are edited by Tiancheng Shen, Chris Lin,Qi Tan& Yeni Adeyemo (omoyeni
 |US01.05.01|	As a claimant, I want to delete an expense claim while changes are allowed.
 |US01.06.01|	As a claimant, I want entered information to be remembered, so that I do not lose data.|
 
-<!-- Use Case 01.01.01 -->
-<a name="01.01.01"></a> 
-### UC 01.01.01 Test Cases:
-    public void testClaim() {
-        String claimName = "test";
-        Date startDate = new Date(111)
-        Date endDate = new Date(222)
-        Claim claim = new Claim(claimName, startDate, endDate);
-        assertTrue("claimName is not equal", claimName.equals(claim.getName()));
-        assertTrue("Start date is not equal", startDate.equals(claim.getstartDate()));
-    　　assertTrue("End date is not equal", endDate.equals(claim.getendDate()));
-    }
-　　　　　
-<!-- Use Case 01.02.01 -->
-<a name="01.02.01"></a> 
-### UC 01.02.01 Test Cases:
-    public void AddDestinationTest() {
-        String des = "Destination";
-        String des2 ="Destination2";
-        String reason1 = "reason1";
-        String reason2 = "reason2";
-        Destination destination = new Destination(des,reason1);
-        Destination destination2 = new Destination(des2,reason2);
-        assertTrue("Destination1 is not equal", destination.getDestination.equals(des));
-        assertTrue("Reason1 is not equal", destination.getReason.equals(reason1));
-        assertTrue("Destination2 is not equal", destination.getDestination.equals(des2));
-        assertTrue("Reason2 is not equal", destination.getReason.equals(reason2));
-    　　assertFalse("Two Destinations are equal", destination.equals(destination2));
-    }
-
-
-<!-- Use Case 01.03.01 -->
-<a name="01.03.01"></a> 
-### UC 01.03.01 Test Cases:
-    public void viewClaimTest() {
-        ClaimActivity activity = claimActivity();
-        TextView claimName = (TextView) activity.findViewById(R.id.ClaimName);
-        TextView startDate = (TextView) activity.findViewById(R.id.StartDate);
-        TextView endDate = (TextView) activity.findViewById(R.id.EndDate);
-        assertNotNull("activity",activity);
-        assertNotNull("ClaimName",claimName);
-        assertNotNull("StartDate",startDate);
-        assertNotNull("EndDate",endDate);
-    }
-　　　　　
-<!-- Use Case 01.04.01 -->
-<a name="01.04.01"></a> 
-### UC 01.04.01 Test Cases:
-    public void editClaimTest() {
-        String claimName = "test";
-        Date startDate = new Date(111);
-        Date endDate = new Date(222);
-        String editName ="different";
-        Date diffStart = new Date(333);
-        Date diffEnd = new Date(444);
-        Claim claim = new Claim(claimName, startDate, endDate);
-        claim.setName(editName);
-        claim.setStartDate(diffStart);
-        claim.setEndDate(diffEnd);
-        assertTrue("Name did not change", claimName.equals(claim.getName()));
-        assertTrue("startDate did not change", startDate.equals(claim.getStartDate()));
-        assertTrue("endDate did not change", endDate.equals(claim.getEndDate()));
-    }
-
-
-<!-- Use Case 01.05.01 -->
-<a name="01.05.01"></a> 
-### UC 01.05.01 Test Cases:
-    public void deleteClaimTest() {
-        String claimName = "test";
-        Date startDate = new Date(111)
-        Date endDate = new Date(222)
-        Claim claim = new Claim(claimName, startDate, endDate);
-        ClaimList claimList = new ClaimList();
-        claimList.addClaim(claim);
-        assertTrue("claim list size isn's big enough",claimList.size() == 1);
-        assertTrue("",claimList.contains(claim));
-        claimList.deleteClaim(claim);
-        assertTrue("claim list size isn't small enough",claimList.size() == 0);
-        assertFalse("Test Claim still contained?",claimList.contains(claim));
-        
-    }
-
-<!-- Use Case 01.06.01 -->
-<a name="01.06.01"></a> 
-### UC 01.06.01 Test Cases:
-    public void SaveClaimTest(){
-        Activity activity = getActivity();
-        Claim claim = new Claim();
-        claim.setName(“A”);
-        claim.setStartDate(new Date(123));
-        claim.setEndDate(new Date(321));
-        claim.setDestination(“B”);
-        claim.setReason(“C”);
-        activity.onDestory();
-        activity.onCreate();
-        assertEquals(“name”, claim.getName(), ”A”);
-        assertEquals(“start date”, claim.getStartDate(), new Date(123));
-        assertEquals(“end date”, claim.getEndDate(), new Date(321));
-        assertEquals(“destination”, claim.getDestination(), “B”);
-        assertEquals(“reason”, claim.getReason(), “C”);
-    }
-
 ##### Expense Claims / Listing
 |||
 |----:|-----|
 |ID|	Description|
 |US02.01.01|	As a claimant, I want to list all my expense claims, showing for each claim: the starting date of |travel, the destination(s) of travel, the claim status, tags, and total currency amounts.|
 |US02.02.01|	As a claimant, I want the list of expense claims to be sorted by starting date of travel, in order from most recent to oldest, so that ongoing or recent travel expenses are quickly accessible.|
-
-<!-- Use Case 02.01.01 -->
-<a name="02.01.01"></a> 
-### UC 02.01.01 Test Cases:
-    public void ListClaimTest(){
-        ClaimList claimlist = new ClaimList();
-        int claimcount = claimlist.getClaimCount();
-        Claim claim = new Claim();
-        claimlist.addClaim(claim);
-        assertTrue(“List works”, claim.equals(claimlist.getclaim(claimcount));
-    }
-
-<!-- Use Case 02.02.01 -->
-<a name="02.02.01"></a> 
-### UC 02.02.01 Test Cases:
-    public void ListSortTest(){
-        ClaimList claimlist = new ClaimList();
-        int claimcount = claimlist.getClaimCount();
-        if claimcount > 1 {
-            Date date1 = claimlist.getclaim(0).getStartDate();
-            Date date2 = claimlist.getclaim(1).getStartDate();
-            for (int i = 1, i < claimcount, i++) {
-                assertTrue(“Claim sorts right”, date1.before(date2));
-                date1 = date2;
-                date2 = claimlist.getclaim(i).getStartDate();
-            }
-        }
-    }
 
 ##### Expense Claims / Tags
 |||
@@ -157,51 +25,6 @@ Test Cases are edited by Tiancheng Shen, Chris Lin,Qi Tan& Yeni Adeyemo (omoyeni
 |US03.01.01|	As a claimant, I want to give an expense claim one or more alphanumeric tags, so that claims can be organized by me into groups.|
 |US03.02.01|	As a claimant, I want to manage my personal use of tags by listing the available tags, adding a tag, renaming a tag, and deleting a tag.|
 |US03.03.01|	As a claimant, I want to filter the list of expense claims by tags, to show only those claims that have at least one tag matching any of a given set of one or more filter tags.|
-
-<!-- Use Case 03.01.01 -->
-<a name="03.01.01"></a> 
-### UC 03.01.01 Test Cases:
-    public void AddTagTest() {
-        Claim claim = new Claim();
-        claim.addTag(“A”);
-        assertTrue(“Tag added”, claim.findTag(“A”))
-    }
-
-<!-- Use Case 03.02.01 -->
-<a name="03.02.01"></a> 
-### UC 03.02.01 Test Cases:
-    public void ManageTagTest() {
-        Claim claim = new Claim();
-
-        claim.addTag(“A”);
-        claim.renameTag(“A”,”B”);
-        assertTrue(“Tag renamed”, claim.findTag(“B”));
-
-        claim.addTag(“C”);
-        claim.deleteTag(“C”);
-        assertFalse(“Tag deleted”, claim.findTag(“C”));
-
-        TagList taglist = new TagList();
-        int tagcount = taglist.getTagCount();
-        if tagcount > 1 {
-            String string1 = taglist.gettag(0).getInitial();
-            String string2 = taglist.gettag(1).getInitial();
-            for (int i = 1, i < tagcount, i++) {
-                assertTrue(“Tag sorts right”, string1.before(string2));
-                string1 = string2;
-                string2 = taglist.gettag(i).getInitial();
-	    }
-        }
-    }
-
-<!-- Use Case 03.03.01 -->
-<a name="03.03.01"></a> 
-### UC 03.03.01 Test Cases:
-    public void FilterByTagTest(){
-        Claim claim = new Claim();
-        claim.addTag(“A”,”B”);
-
-    }
 
 ##### Expense Items / Overall
 |||
@@ -215,169 +38,13 @@ US04.05.01|As a claimant, I want to view an expense item and its details.|
 US04.06.01|	As a claimant, I want to edit an expense item while changes are allowed.|
 US04.07.01|	As a claimant, I want to delete an expense item while changes are allowed.|
 US04.08.01|	As a claimant, I want the entry of an expense item to have minimal required navigation in the user interface.|
-###UC 04.01.01 Test Cases:
-      
 
-
-
-    public void testExpenseItems040101(){
-		//Data initial
-	    Expense expense = Case.newExpense();
-	    Expense expense2 =Case.newExpense();
-	    Date date1= new Date(111);
-	    Date date2= new Date(222);
-	    String category1 = "aaa";
-	    String category2 = "bbb";
-	    String text1 = "ccc";
-	    String text2 = "ddd";
-	    int amount1 = 1;
-	    int amount2 = 2;
-	    String unit1 ="CAD";
-	    String unit2= "USD";
-	    
-	    
-	    
-	    
-	    //Add 2 different expense in one Claim Case 
-	    Case.addExpenseDate(expense,date1);
-	    Case.addExpenseDate(expense2,date2);
-	    Case.addExpenseCategory(expense,category1);
-	    Case.addExpenseCategory(expense2,category2);
-	    Case.addExpenseDescription(expense,text1);
-	    Case.addExpenseDescription(expense2,text2);
-	    Case.addExpenseAmountSpent(expense,amount1);
-	    Case.addExpenseAmountSpent(expense2,amount2);
-	    Case.addExpenseUnit(expense,unit1);
-	    Case.addExpenseUnit(expense2,unit2);
-	    
-	    
-	    
-	    
-	    //test if it is work
-	    assertTrue("Date1 is not wrote in", date1.equals(Case.getExpenseDate(expense)));
-	    assertTrue("Date2 is not wrote in", date2.equals(Case.getExpenseDate(expense2)));
-	    assertTrue("Category1 is not worte in", category1.equals(Case.getExpenseCategory(expense)));
-	    assertTrue("Category2 is not worte in", category2.equals(Case.getExpenseCategory(expense2)));
-	    assertTrue("Amount1 is not worte in", amount1.equals(Case.getExpenseAmount(expense)));
-	    assertTrue("Amount2 is not worte in", amount2.equals(Case.getExpenseAmount(expense2)));
-	    assertTrue("Unit1 is not worte in", unit1.equals(Case.getExpenseUnit(expense)));
-	    assertTrue("Unit2 is not worte in", unit2.equals(Case.getExpenseUnit(expense2)));
-	    assertTrue("Description1 is not worte in", text1.equals(Case.getExpenseDescription(expense)));
-	 	assertTrue("Description2 is not worte in", text2.equals(Case.getExpenseDescription(expense2)));
-	 
-	    
-
-	}
-
-###UC 04.02.01 Test Cases:
-
-
-    public void testExpenseItems040102(ExpenseItem){
-		String[] myStringArray = {"air fare", "ground transport", "vehicle rental", "private automobile", "fuel", "parking", "registration", "accommodation", "meal","supplies"}
-		assertTrue("out of option", myStringArray.contains(ExpenseItem.getCategory()));
-		 }
-	}
-
-
-###UC 04.03.01 Test Cases:
-
-
-
-    public void testExpenseItems040103(ExpenseItem){
-	      String[] myStringArray2 = {CAD, USD, EUR, GBP, CHF, JPY, CNY}
-	      assertTrue("out of option", myStringArray2.contains(ExpenseItem.getUnit()));
-	    }
-	}
-
-
-
-###UC 04.04.01 Test Cases:
-I don't know about this one :(
-
-
-###UC 04.05.01 Test Cases:
-
-
-
-         public void viewExpenseTest() {
-                ExpenseActivity activity = ExpenseActivity();
-                TextView expenseName = (TextView) activity.findViewById(R.id.ExpenseName);
-                TextView expenseDate = (TextView) activity.findViewById(R.id.ExpenseDate);
-                TextView expenseCategory = (TextView) activity.findViewById(R.id.ExpenseCategory);
-                TextView expenseAmount = (TextView) activity.findViewById(R.id.ExpenseAmount);
-                TextView expenseDescrption = (TextView) activity.findViewById(R.id.ExpenseDescrption);
-                TextView expenseUnit = (TextView) activity.findViewById(R.id.ExpenseUnit);
-                assertNotNull("activity",activity);
-                assertNotNull("ExpenseName",expenseName);
-                assertNotNull("ExpenseDate",expenseDate);
-                assertNotNull("ExpenseCategory",expenseCategory);
-                assertNotNull("ExpenseAmount",expenseAmount);
-                assertNotNull("ExpenseUnit",expenseUnit);
-                assertNotNull("ExpenseDescrption",expenseDescrption);
-}
-
-
-
-###UC 04.06.01 Test Cases:
-
-
-
-     public void editExpenseTest() {
-            Date date1= new Date(111);
-	        Date date2= new Date(222);
-	        String category1 = "aaa";
-	        String category2 = "bbb";
-	        String text1 = "ccc";
-	        String text2 = "ddd";
-	        int amount1 = 1;
-	        int amount2 = 2;
-	        String unit1 ="CAD";
-	        String unit2= "USD";
-            Expense expense = new Expense(data1, category1, amount1,unit1,text1);
-            expense.setDate(data2);
-            expense.setCategory(category2);
-            expense.setText(amount2);
-            expense.setAmount(unit2);
-            expense.setUnit(text2);
-           
-            assertTrue("Date did not change", date2.equals(expense.getDate()));
-            assertTrue("Category did not change", category2.equals(expense.getStartCategory()));
-            assertTrue("Unit did not change", unit2.equals(expense.getUnit()));
-            assertTrue("Amount did not change", amount2.equals(expense.getAmount()));
-            assertTrue("Description did not change", text2.equals(expense.getDescription()));
-}
-
-
-
-###UC 04.07.01 Test Cases:
-
-
-     public void deleteExpenseTest() {
-	  	   Date date1= new Date(111);
-	       Date date2= new Date(222);
-	       String category1 = "aaa";
-           String text1 = "ccc";	   
-	       int amount1 = 1;
-	       String unit1 ="CAD";
-           Expense expense = new Expense(data1, category1, amount1,unit1,text1);
-           ExpenseList expenseList = new ExpenseList();
-           expenseList.addExpense(expense);
-           assertTrue("expense list size isn's big enough",expenseList.size() == 1);
-           assertTrue("not created",expenseList.contains(expense));
-           claimList.deleteExpense(expense);
-           assertTrue("Expense list size isn't small enough",expenseList.size() == 0);
-           assertFalse("Test Expense still contained?",expenseList.contains(expense));
-
-}
-
-
-
-###UC 04.08.01 Test Cases:
 ##### Expense Items / Listing
 |||
 |----:|-----|
 |ID	|Description|
 |US05.01.01	|As a claimant, I want to list all the expense items for a claim, in order of entry, showing for each expense item: the date the expense was incurred, the category, the textual description, amount spent, unit of currency, whether there is a photographic receipt, and incompleteness indicator.|
+
 ##### Expense Items / Receipts
 |||
 |----:|-----|
@@ -386,6 +53,7 @@ I don't know about this one :(
 |US06.02.01|	As a claimant, I want to view any attached photographic receipt for an expense item.|
 |US06.03.01|	As a claimant, I want to delete any attached photographic receipt on an editable expense item, so that unclear images can be re-taken.|
 |US06.04.01|	As a sysadmin, I want each receipt image file to be under 65536 bytes in size.|
+
 ##### Expense Claims / Statuses
 |||
 |----:|-----|
@@ -395,71 +63,6 @@ I don't know about this one :(
 |US07.03.01|	As a claimant, I want a submitted expense claim that was not approved to be denoted by a claim status of returned, with further changes allowed by me to the claim information.|
 |US07.04.01|	As a claimant, I want a submitted expense claim that was approved to be denoted by a claim status of approved, with no further changes allowed by me to the claim information (except the tags).|
 |US07.05.01|	As a claimant, I want to see the name of the approver and any comment(s) from the approver on a returned or approved claim.|
-
-<!-- Use Case 07.01.01 -->
-<a name="07.01.01"></a> 
-### UC 07.01.01 Test Cases:
-	public void submitExpenseTest() {
-	//assuming Claim claim already has values in it
-		claim.submit();
-		claim.disableEdit();
-		claim.setCurrentStatus("Submitted");
-	
-		assertTrue("Status not equal to submitted", claim.getCurrentStatus == "Submitted");
-		assertFalse("Changes can still be made", findViewById() instanceof EditText);
-	}
-
-<!-- Use Case 07.02.01 -->
-<a name="07.02.01"></a> 
-### UC 07.02.01 Test Cases:
-	public void missingValuesTest() {
-		if (submit == true){
-			for (int i = 0; i < expenseList.size; i++){
-				if (expenseList.getItem(i) == null){
-					Toast.makeText(this, "Missing values!", Toast.LENGTH_LONG).show();
-			}
-		}
-		}
-		
-		for (int i = 0; i < expenseList.size; i++){
-			assertNotNull("There is an item in expenseList that is null", getItem(i));
-		}
-	}
-
-<!-- Use Case 07.03.01 -->
-<a name="07.03.01"></a> 
-### UC 07.03.01 Test Cases:
-	public void returnedClaimTest() {
-		if (claim.getApproverStatus == "Return"){
-			claim.setCurrentStatus("Returned");
-		}
-		
-		assertTrue("Claim status is not equal to approver's updated status", claim.getCurrentStatus.equals(claim.getApproverStatus));
-		assertTrue("Changes can still not be made", findViewById() instanceof EditText);
-	}
-
-<!-- Use Case 07.04.01 -->
-<a name="07.04.01"></a> 
-### UC 07.04.01 Test Cases:
-	public void approvedClaimTest() {
-		if (claim.getApproverStatus == "Approved"){
-			claim.setCurrentStatus("Approved");
-		}
-		
-		assertTrue("Claim status not updated", claim.getCurrentStatus.equals(claim.getApproverStatus));
-		assertFalse("Still editable", findViewById() instanceof EditText);
-	}
-
-<!-- Use Case 07.05.01 -->
-<a name="07.05.01"></a> 
-### UC 07.05.01 Test Cases:
-	public void approverCommentsTest() {
-		TextView approverName = (TextView) activity.findViewById(R.id.approverName);
-		TextView approverComments = (TextView) activity.findViewById(R.id.approverComments);
-		
-		assertNotNull("ApproverName",approverName);
-		assertNotNull("ApproverComments",approverComments);
-	}
 
 ##### Expense Claims / Approval
 |||
@@ -473,6 +76,7 @@ I don't know about this one :(
 |US08.06.01|	As an approver, I want to add a comment to a submitted expense claim, so that I can explain why the claim was returned or provide accounting details for a payment.|
 |US08.07.01|	As an approver, I want to return a submitted expense claim that was not approved, denoting the claim status as returned and setting my name as the approver for the expense claim.|
 |US08.08.01|	As an approver, I want to approve a submitted expense claim that was approved, denoting the claim status as approved and setting my name as the approver for the expense claim.|
+
 ##### Expense Claims / Offline
 |||
 |----:|-----|
