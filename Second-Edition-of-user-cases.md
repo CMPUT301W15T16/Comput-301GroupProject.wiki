@@ -1,4 +1,4 @@
-The following part is edited by Tiancheng Shen until "Submit Claim"
+The following part is edited by Tiancheng Shen until "Submit Claim" use case.
 
 ##### Expense Claims / Overall
 |||
