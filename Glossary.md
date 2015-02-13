@@ -1,4 +1,4 @@
-edit by Qi TAn  
+edit by Qi Tan  
 ##Approver
 -A user who is responsible for approving or rejecting the submitted ###Claims with comments.
 
