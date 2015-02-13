@@ -8,7 +8,7 @@ edit by Qi Tan
 ##Claimant 
 -A User who creates the claims and submit it to **Approver**   
 
-###Currency 
+##Currency 
 -The unit of money which include CAD, USD, EUR, GBP, CHF, JPY, CNY  
 
 ##ExpenseItem
