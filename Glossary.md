@@ -5,14 +5,14 @@ Modified by Tiancheng Shen
 -A user who is responsible for approving or rejecting the submitted **Claims** with comments.
 
 ##Claim
--A set of  **Expense Items** which contains a start Date,an end Date,a **Claimant**'s name, destinations visited and the reason for traveling
+-A set which contains a start Date,an end Date,a **Claimant**'s name, destinations visited, reasons for traveling and a list of **expense items**.
 
 ##Claimant 
--A User who creates the claims and submit it to **Approver**   
+-A user who creates the **Claims** and records **Expense Items** and submit them to **Approver**   
 
 ##Currency 
--The unit of money which include CAD, USD, EUR, GBP, CHF, JPY, CNY  
+-The unit of money which includes CAD, USD, EUR, GBP, CHF, JPY, CNY  
 
-##ExpenseItem
--A specific cost record with a category, a date, an amount with specified  **Currency**, description and an optional recept 
+##Expense Item
+-A specific cost recorded with category, date, amount with specified  **Currency**, description and an optional receipt photo 
  
