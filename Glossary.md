@@ -2,13 +2,16 @@ Edited by Qi Tan
 Modified by Tiancheng Shen
 
 ##Approver
--A user who is responsible for approving or rejecting the submitted **Claims** with comments.
+-A user who is responsible for approving or rejecting the submitted **claims** with comments.
 
 ##Claim
--A set which contains a start Date,an end Date,a **Claimant**'s name, destinations visited, reasons for traveling and a list of **expense items**.
+-A set which contains a start Date,an end Date,a **claimant**'s name, destinations visited, reasons for traveling and a list of **expense items**.
 
 ##Claimant 
--A user who creates the **Claims** and records **Expense Items** and submit them to **Approver**   
+-A user who creates the **Claims** and records **Expense Items** and submit them to **approver**.
+
+##Tags
+-A mark which is used to classify the **claims**. **Claimant** can also search **claims** through it.
 
 ##Currency 
 -The unit of money which includes CAD, USD, EUR, GBP, CHF, JPY, CNY  
