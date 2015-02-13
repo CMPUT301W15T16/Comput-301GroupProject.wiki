@@ -1,5 +1,3 @@
-#GlOSSARY  
-  
 edit by Qi TAn  
 ##Approver
 -A user who is responsible for approving or rejecting the submitted ###Claims with comments.
