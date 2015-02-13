@@ -1,5 +1,4 @@
-Comput 301
-Planning, Chris Lin
+Edit by Chris Lin
 
 |||
 |----:|-----|
