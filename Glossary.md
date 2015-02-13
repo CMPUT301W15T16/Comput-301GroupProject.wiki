@@ -1,5 +1,6 @@
-Edited by Qi Tan
-Modified by Tiancheng Shen
+Edited by Qi Tan.
+
+Modified by Tiancheng Shen.
 
 ##Approver
 -A user who is responsible for approving or rejecting the submitted **claims** with comments.
