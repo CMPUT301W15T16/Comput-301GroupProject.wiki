@@ -3,22 +3,36 @@ Edited by Qi Tan.
 Modified by Tiancheng Shen.
 
 ##Approver
--A user who is responsible for approving or rejecting the submitted **claims** with comments.
+-General definition: One who approves. Formerly, one who made proof or trial.(http://www.thefreedictionary.com/Approver)
+
+-App definition: A user who is responsible for approving or rejecting the submitted **claims** with comments.
 
 ##Claim
--A set which contains a start Date,an end Date,a **claimant**'s name, destinations visited, reasons for traveling and a list of **expense items**.
+-General definition: A statement saying that something happened a certain way. (http://www.merriam-webster.com/dictionary/claim)
+
+-App definition: A set which contains a **claimant**'s name, a start Date, an end Date, destinations visited, reasons for traveling and a list of **expense items**.
 
 ##Claimant 
--A user who creates the **Claims** and records **Expense Items** and submit them to **approver**.
+-General definition: A person who makes a claim. (http://dictionary.reference.com/browse/claimant)
+
+-App definition: A user who creates the **claims** and submits them to **approver**.
 
 ##Tags
--A mark which is used to classify the **claims**. **Claimant** can also search **claims** through it.
+-General definition: A brief quotation used for rhetorical emphasis or sententious effect. (http://www.merriam-webster.com/dictionary/tag)
+
+-App definition: A mark which is used to classify the **claims**. **Claimant** can also search **claims** through it.
 
 ##Currency 
--The unit of money which includes CAD, USD, EUR, GBP, CHF, JPY, CNY  
+-General definition: Something that is used as a medium of exchange; money. (http://dictionary.reference.com/browse/currency)
+
+-App definition: The unit of money which includes CAD, USD, EUR, GBP, CHF, JPY, CNY  
 
 ##Expense Item
--A specific cost recorded with category, date, amount with specified  **Currency**, description and an optional receipt photo 
+-General definition: A cause or occasion of spending. (http://dictionary.reference.com/browse/expense)
+
+-App definition: A specific cost recorded with category, date, amount with specified  **Currency**, description and an optional receipt photo 
  
 ##Claim Status
--Indicates the status of a claim. It includes "Submitted", which cannot be edited by **claimant**; "Returned", which can be edited by **claimant**, and "Approved", which cannot be edited by **claimant**. All statuses are decided by **approver** after submitted by **claimant**.
+-General definition: Claim status defines what stage your claim is in at a given time. (https://www.bwc.ohio.gov/worker/programs/claiminfo/CIDescription.asp)
+
+-App definition: Indicates the status of a claim. It includes "Submitted", which cannot be edited by **claimant**; "Returned", which can be edited by **claimant**, and "Approved", which cannot be edited by **claimant**. All statuses are decided by **approver** after submitted by **claimant**.
