@@ -26,7 +26,7 @@ The following part is edited by Tiancheng Shen until "Submit Claim" use case.
 |Participating Actors|Claimant|
 |Goal|View an expense claim with details|
 |Trigger|Long click on the claim|	
-|Precondition|At least one created claim|	
+|Precondition|Claimant logged on|	
 |Postcondition|Device shows details of the claim on screen|
 |Basic Flow|
 1|Claimant long clicks on a claim|
@@ -40,7 +40,7 @@ The following part is edited by Tiancheng Shen until "Submit Claim" use case.
 |Participating Actors|Claimant|
 |Goal|Edit a created claim|
 |Trigger|Long click on the claim, then click Edit button|	
-|Precondition|At least one created claim, which is not submitted or approved|	
+|Precondition|Claimant logged on|	
 |Postcondition|The content of the claim has been updated|
 |Basic Flow|
 1|Claimant long clicks on a claim|
