@@ -36,3 +36,8 @@ Modified by Tiancheng Shen.
 -General definition: Claim status defines what stage your claim is in at a given time. (https://www.bwc.ohio.gov/worker/programs/claiminfo/CIDescription.asp)
 
 -App definition: Indicates the status of a claim. It includes "Submitted", which cannot be edited by **claimant**; "Returned", which can be edited by **claimant**, and "Approved", which cannot be edited by **claimant**. All statuses are decided by **approver** after submitted by **claimant**.
+
+##Sysadmin
+-General definition: System administrator. A person who is responsible for the upkeep, configuration, and reliable operation of computer systems; especially multi-user computers, such as servers. (http://en.wikipedia.org/wiki/System_administrator)
+
+-App definition: A restriction built in the app to restrict each receipt image file to be under 65536 bytes in size.
