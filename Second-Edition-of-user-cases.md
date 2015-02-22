@@ -232,9 +232,7 @@ The following part is edited by Tiancheng Shen until "Submit Claim" use case.
 |Postcondition|See a list of items with details sorted by entry|
 |Basic Flow|
 1|Claimant long clicks on a claim|
-2|Device shows details of the claim on screen|
-3|Claimant clicks Edit button and enter the edit page|
-4|Claimant clicks View/Add Expense button|
+2|Device shows details of the claim on screen, which includes item list|
 ##### Attach a Photo of Receipt to an Expense Item
 |||
 |----:|-----|
@@ -271,12 +269,7 @@ The following part is edited by Tiancheng Shen until "Submit Claim" use case.
 |Postcondition|Device shows a photo and other details of an item|
 |Basic Flow|
 1|Claimant long clicks on a claim|
-2|Device shows details of the claim on screen|
-3|Claimant clicks Edit button and enter the edit page|
-4|Claimant clicks View/Add Expense button|
-5|Claimant long clicks on an item|
-6|Device shows details of the item on screen|
-7|Claimant clicks Back Button|
+2|Device shows details of the claim on screen, which includes item list indicates if there is photos|
 ##### Delete the Photo from the Expense Item
 |||
 |----:|-----|
