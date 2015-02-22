@@ -72,9 +72,9 @@ The following part is edited by Tiancheng Shen until "Submit Claim" use case.
 |User Stories|US01.06.01|
 |Participating Actors|Claimant|
 |Goal|Data is persistent in the app|
-|Trigger|Claimant restart the app|	
+|Trigger|Once claimant save his edit|	
 |Precondition|At least one created claim|	
-|Postcondition|Data is persistent after restart the app|
+|Postcondition|Data is persistent once claimant click save button. Even after restarting the app|
 |Basic Flow|
 1|Claimant creates at least one claim|
 2|Claimant quits the app|
