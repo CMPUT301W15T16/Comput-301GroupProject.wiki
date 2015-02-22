@@ -140,7 +140,7 @@ The following part is edited by Tiancheng Shen until "Submit Claim" use case.
 |Precondition|At least one created claim with a tag|	
 |Postcondition|All claims with the tags match requirement have been listed on the claim list|
 |Basic Flow|
-1|Claimant inputs required tag in text field|
+1|Claimant selects a tag from tag list|
 2|Claimant clicks on Search by Tags button|
 ##### Add an Expense Item to a Claim
 |||
