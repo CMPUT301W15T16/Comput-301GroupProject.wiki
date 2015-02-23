@@ -118,12 +118,12 @@ The following use cases are edited by Tiancheng Shen until "Submit Claim" use ca
 |||
 |----:|-----|
 |Use Case Name|List Claim|	
-|User Stories|US02.01.01; US02.02.01|
+|User Stories|US02.01.01|
 |Participating Actors|Claimant|
-|Goal|See a list of claims with details sorted by starting date|
+|Goal|See a list of claims with details|
 |Trigger|After log on and there is at least one claim|	
 |Precondition|At least one created claim|	
-|Postcondition|See a list of claims with details sorted by starting date|
+|Postcondition|See a list of claims with details|
 |Basic Flow|
 1|Claimant logs on|
 2|Claimant has at least one claim|
@@ -140,6 +140,21 @@ The following use cases are edited by Tiancheng Shen until "Submit Claim" use ca
         claimlist.getclaim(claim);
         assertTrue("List works", claim.equals(claimlist.getclaim(claimcount)));
     }
+
+##### View the Sorted Claim List
+|||
+|----:|-----|
+|Use Case Name|List Sorted Claim|	
+|User Stories|US02.02.01|
+|Participating Actors|Claimant|
+|Goal|See a list of claims with details sorted by starting date|
+|Trigger|After log on and there is at least one claim|	
+|Precondition|At least one created claim|	
+|Postcondition|See a list of claims with details sorted by starting date|
+|Basic Flow|
+1|Claimant logs on|
+2|Claimant has at least one claim|
+3|Device shows claim list|
 
 <!-- Use Case 02.02.01 -->
 <a name="02.02.01"></a> 
