@@ -1,4 +1,4 @@
-The following part is edited by Tiancheng Shen until "Submit Claim" use case.
+The following use cases are edited by Tiancheng Shen until "Submit Claim" use case.
 
 **the following lists are users cases**
 ####################################
@@ -92,6 +92,28 @@ The following part is edited by Tiancheng Shen until "Submit Claim" use case.
 2|Claimant quits the app|
 3|Claimant clicks the app|
 4|Device shows home page|
+
+<!-- Use Case 02.01.01 -->
+<a name="02.01.01"></a> 
+##### UC 02.01.01 Test Cases:
+    //Edited by Tiancheng Shen
+    public void SaveClaimTest(){
+        Activity activity = getActivity();
+        Claim claim = new Claim();S
+        claim.getName("A");
+        claim.setStartDate(new Date(123));
+        claim.setEndDate(new Date(321));
+        claim.addDestination("B");
+        claim.setReason("C");
+        activity.finish();
+        activity.recreate();
+        assertEquals("Name saved", claim.getName(), "A");
+        assertEquals("Start date saved", claim.getStartDate(), new Date(123));
+        assertEquals("End date saved", claim.getEndDate(), new Date(321));
+        assertEquals("Destination saved", claim.getDestination(), "B");
+        assertEquals("Reason saved", claim.getReason(), "C");
+    }
+
 ##### View the Claim List
 |||
 |----:|-----|
@@ -106,6 +128,37 @@ The following part is edited by Tiancheng Shen until "Submit Claim" use case.
 1|Claimant logs on|
 2|Claimant has at least one claim|
 3|Device shows claim list|
+
+<!-- Use Case 02.01.01 -->
+<a name="02.01.01"></a> 
+##### UC 02.01.01 Test Cases:
+    //Edited by Tiancheng Shen
+    public void ListClaimTest(){
+        ClaimList claimlist = new ClaimList();
+        int claimcount = claimlist.getClaimCount();
+        Claim claim = new Claim(null);
+        claimlist.getclaim(claim);
+        assertTrue("List works", claim.equals(claimlist.getclaim(claimcount)));
+    }
+
+<!-- Use Case 02.02.01 -->
+<a name="02.02.01"></a> 
+##### UC 02.02.01 Test Cases:
+    //Edited by Tiancheng Shen
+    public void ListSortTest(){
+        ClaimList claimlist = new ClaimList();
+        int claimcount = claimlist.getClaimCount();
+        if (claimcount > 1) {
+            Date date1 = claimlist.getclaim(0).getStartDate();
+            Date date2 = claimlist.getclaim(1).getStartDate();
+            for (int i=1; i<claimcount; i++) {
+                assertTrue("Claim sorts right", date1.before(date2));
+                date1 = date2;
+                date2 = claimlist.getclaim(i).getStartDate();
+            }
+        }
+    }
+
 ##### Add A Tag for A Claim
 |||
 |----:|-----|
@@ -379,7 +432,7 @@ The following part is edited by Tiancheng Shen until "Submit Claim" use case.
 7|Claimant clicks Delete Photo button|
 |Exception|The claim has been submitted or approved|
 
-The following part is edited by Di Meng
+The following use cases are edited by Di Meng
 
 ##### Submit Claim
 |||
