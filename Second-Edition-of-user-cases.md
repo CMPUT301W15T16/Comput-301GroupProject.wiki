@@ -732,8 +732,23 @@ The following use cases are edited by Tiancheng Shen until "Submit Claim" use ca
 1|The claim has been submitted or approved|
 2|The image is above 65536 bytes in size|
 
-[Test Code]
-(https://github.com/CMPUT301W15T16/Comput-301GroupProject/blob/master/AppTest/src/com/example/team16app/test/ExpenseItemReceiptTest.java)
+<!-- Use Case 06.04.01 -->
+<a name="06.04.01"></a> 
+##### UC 06.04.01 Test Cases:
+    public class Sizeoverlimit {
+        //case 06-0401
+        //make sure the size of the image file is below 65536 bytes
+        public void testLargeBitmap(){
+            Bitmap img = Bitmap.createBitmap(1000, 1000, Bitmap.Config.ARGB_8888 );
+            Claim claim = new Claim("test", new Date(111), new Date(222));		
+            claim.addReceipt(img);
+            Bitmap result = claim.getReceipt();
+            if(result.getByteCount() > 65536){
+                fail("over the limit");
+            }
+            assertFalse("", img == result);
+        }
+    }
 
     //US06.02.01
     public void viewReceiptTest(){
