@@ -670,6 +670,8 @@ User Stories|	US08.08.01|
 1|approver hit approve claim button for selected claim|
 2|system sent the message to user|
 3|User receive the claim with returned status and approver’s name and comments|
+[test code for case 09]
+(https://github.com/CMPUT301W15T16/Comput-301GroupProject/blob/master/AppTest/src/com/example/team16app/test/Case9Test.java)
 ##### Approve Claim
 |||
 |----:|-----|
@@ -684,5 +686,3 @@ User Stories|	US08.08.01|
 1| connect to the internet|
 2| system push the claims and itmes with all information to approver|
 |Exceptions|	There is no claims in the claim list|
-[Test Code]
-(https://github.com/CMPUT301W15T16/Comput-301GroupProject/blob/master/AppTest/src/com/example/team16app/test/Case9Test.java)
