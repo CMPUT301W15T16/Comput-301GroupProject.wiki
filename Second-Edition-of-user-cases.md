@@ -429,7 +429,9 @@ The following use cases are edited by Tiancheng Shen until "Submit Claim" use ca
 6|Claimant selects a category from the category list|
 7|Claimant clicks Update button|
 |Exception|The claim has been submitted or approved|    
-
+     //qtan
+     //UC 04.02.01 Test Cases:
+     //make sure the category is one of air fare, ground transport, vehicle rental, private automobile, fuel, parking, registration, accommodation, meal, or supplies
     public void testItemItems040102(Item item){
         String[] myStringArray = {"air fare", "ground transport", "vehicle rental", "private automobile", "fuel", "parking", "registration", "accommodation", "meal","supplies"}
         assertTrue("out of option", myStringArray.contains(item.getCategory()));
@@ -454,7 +456,9 @@ The following use cases are edited by Tiancheng Shen until "Submit Claim" use ca
 6|Claimant selects a currency from the currency list|
 7|Claimant clicks Update button|
 |Exception|The claim has been submitted or approved|  
-    
+     //qtan
+     //UC 04.03.01 Test Cases:
+     //make sure the currency is one of CAD, USD, EUR, GBP, CHF, JPY, or CNY
     public void testItemItems040103(Item item){
         String[] myStringArray2 = {CAD, USD, EUR, GBP, CHF, JPY, CNY}
         assertTrue("out of option", myStringArray2.contains(item.getUnit()));
@@ -644,16 +648,17 @@ The following use cases are edited by Tiancheng Shen until "Submit Claim" use ca
 3|Claimant clicks Edit button and enter the edit page|
 4|Claimant clicks View/Add Expense button|
 5|Claimant long clicks on an item|
-6|Device shows details of the item on screen|  
+6|Device shows details of the item on screen|    
 
-   //qtan
-   //UC 04.08.01
-   // we can test it by select the Claimant after log in as "claimant"
-   //then select an claim by clicking to selcet the ItemList
-   //to see if it is work
-   //Specified operation in story board
-[test code]
-(https://github.com/CMPUT301W15T16/Comput-301GroupProject/blob/master/AppTest/src/com/example/team16app/test/Case5Test.java)
+//qtan  
+//UC 04.08.01  
+// we can test it by select the Claimant after log in as "claimant"  
+//then select an claim by clicking to selcet the ItemList  
+//to see if it is work  
+//Specified operation in story board  
+
+
+
 ##### View the Expense Item List with Details
 |||
 |----:|-----|
