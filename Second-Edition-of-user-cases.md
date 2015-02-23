@@ -289,25 +289,23 @@ The following part is edited by Tiancheng Shen until "Submit Claim" use case.
 7|Claimant clicks Edit button|
 8|Claimant clicks Delete button|
 |Exception|The claim has been submitted or approved|
-##### Add an Expense Item to a Claim
+##### Minimal Required Navigation in the User Interface
 |||
 |----:|-----|
-|Use Case Name|Add Item|	
+|Use Case Name|Minimal Navigation|	
 |User Stories|US04.08.01|
 |Participating Actors|Claimant|
-|Goal|Add an expense item to a claim|
-|Trigger|Enter the claim edit page, then click View/Add Expense button, then click Add Expense button|	
-|Precondition|At least one created claim|	
-|Postcondition|Expense items and details have been added to the claim|
+|Goal|Check if we can enter an expense item within 2-4 button presses|
+|Trigger|Enter the claim edit page, then click View/Add Expense button, then long click on an item|	
+|Precondition|A claim with At least one expense item|	
+|Postcondition|Enter an expense item within 2-4 button presses|
 |Basic Flow|
 1|Claimant long clicks on a claim|
 2|Device shows details of the claim on screen|
 3|Claimant clicks Edit button and enter the edit page|
 4|Claimant clicks View/Add Expense button|
-5|Claimant clicks Add Expense button|
-6|Claimant inputs information of an item|
-7|Claimant clicks Update button|
-|Exception|The claim has been submitted or approved|
+5|Claimant long clicks on an item|
+6|Device shows details of the item on screen|
 ##### View the Expense Item List with Details
 |||
 |----:|-----|
