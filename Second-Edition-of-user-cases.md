@@ -4,6 +4,8 @@ The following part is edited by Tiancheng Shen until "Submit Claim" use case.
 ####################################
 
 ##### Add a Claim
+[Test Code]
+(https://github.com/CMPUT301W15T16/Comput-301GroupProject/blob/master/AppTest/src/com/example/team16app/test/ClaimTest.java)
 |||
 |----:|-----|
 |Use Case Name|Add Claim|	
