@@ -667,6 +667,20 @@ User Stories|	US08.08.01|
 1|approver hit approve claim button for selected claim|
 2|system sent the message to user|
 3|User receive the claim with returned status and approver’s name and comments|
+##### Ensure claimant cannot approve a claim
+|||
+|----:|-----|
+|Use Case Name|	Approve Claim|
+User Stories|	US08.09.01|
+|Participating Actors|	approver/claimant|
+|Goal|ensure Approver cannot return or approve an expense claim for which he login as a claimant|
+|Trigger| Approver login claimant account|
+|Precondition	|user have same acount which has both approver and claimant, and login as a claimant|
+|Postcondition|	system did nothing as give warning|
+|Basic Flow|
+1|user has both claimant and approver in the same account and log in as claimant|
+2|user try to approve a claim|
+3|system did nothing change and give warning to user|
 [test code for case 09]
 (https://github.com/CMPUT301W15T16/Comput-301GroupProject/blob/master/AppTest/src/com/example/team16app/test/Case9Test.java)
 ##### Approve Claim
@@ -678,8 +692,9 @@ User Stories|	US08.08.01|
 |Goal|	 Allow user make and work on expense claims and items while offline, and push application and expense information online once get connectivity|
 |Trigger|Connected to internet|
 |Precondition|	User have a claims|
-|Postcondition|	User can edit claim offline and able to push the claim to approver once connect to the internet.|
+|Postcondition|	User can edit claim offline and able to push the claim to approver once connect to the internet.The status of submmited claim will be cancelled once submitted to approver|
 |Basic Flow|
 1| connect to the internet|
 2| system push the claims and itmes with all information to approver|
+3| the status of the submitted claim will be cancelled|
 |Exceptions|	There is no claims in the claim list|
