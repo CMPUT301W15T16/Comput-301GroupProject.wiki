@@ -266,10 +266,10 @@ The following part is edited by Tiancheng Shen until "Submit Claim" use case.
 |Goal|View the photo of receipt of an item|
 |Trigger|Long click on an expense item|	
 |Precondition|At least one created item with a photo|	
-|Postcondition|Device shows a photo and other details of an item|
+|Postcondition|Device shows a photo|
 |Basic Flow|
 1|Claimant long clicks on a claim|
-2|Device shows details of the claim on screen, which includes item list indicates if there is photos|
+2|Device shows photos else show no photo available|
 ##### Delete the Photo from the Expense Item
 |||
 |----:|-----|
