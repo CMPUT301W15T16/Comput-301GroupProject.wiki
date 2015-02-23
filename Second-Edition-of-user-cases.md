@@ -19,6 +19,9 @@ The following part is edited by Tiancheng Shen until "Submit Claim" use case.
 2|Enter the edit page|
 3|Claimant inputs information of a claim|
 4|Claimant presses Save button|
+
+[Test Code]
+(https://github.com/CMPUT301W15T16/Comput-301GroupProject/blob/master/AppTest/src/com/example/team16app/test/ClaimTest.java)
 ##### View a Claim with Details
 |||
 |----:|-----|
