@@ -569,7 +569,8 @@ The following use cases are edited by Di Meng
 |Exceptions|
 1|the approver did not leave any comments|
 1.1| system just display the name of approver|
-
+[test code for case 08]
+(https://github.com/CMPUT301W15T16/Comput-301GroupProject/blob/master/AppTest/src/com/example/team16app/test/Case8Test.java)
 ##### View List Submitted Claim
 |||
 |----:|-----|
