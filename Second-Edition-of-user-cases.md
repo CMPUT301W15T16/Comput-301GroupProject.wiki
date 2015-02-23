@@ -940,6 +940,54 @@ The following use cases are edited by Di Meng
 2|approve select the claim and jump into the claim information view|
 |Exceptions|	User does not send any claim and system do nothing.|
 
+<!-- Use Case 08.01.01 -->
+<a name="08.01.01"></a> 
+##### UC 08.01.01 Test Cases:
+    //US08.01.01 & US08.06.01
+    public void SubmittedClaimsTest() {
+        // init the controller
+        ClaimListController list = new ClaimListController();
+        // set all values
+        Claim claim = new Claim();
+        claim.getStartDate(20121212);
+        claim.getEndDate(20130101);
+        claim.getStatus("submit");
+        claim.getName("approver test");
+        claim.addDestination("Beijing");
+        claim.getCurrency("EUR");
+        claim.getCost(1000);
+        claim.addComment("test comment");
+        ClaimListController test_con = new ClaimListController();
+        test_con.add(claim);
+        Claim output = list.get(0);
+		
+        // do the test
+        assertEquals("start date not same",claim.getStartDate(0),output.getStartDate(0));
+        assertEquals("end date not same",claim.getEndDate(0),output.getEndDate(0));
+        assertEquals("status not same",claim.getStatus,output.getStatus(null));
+        assertEquals("name not same",claim.getName,output.getName);
+        assertEquals("destination not same",claim.getDestination,output.getDestination());
+        assertEquals("total not same",claim.getCurrency(),output.getCurrency());
+        assertEquals("currency not same",claim.getCurrency(),output.getCurrency());
+        assertEquals("cost not same",claim.getCost(0),output.getCost(0));
+        assertEquals("comment not equal","hello world",claim.getComment());
+    }
+	
+    //US08.02.01 check if the claim is sorted in approver's list
+    public void SortClaimTest() {
+        // Populate the claim controller
+        Claim a = new Claim(null);
+        Claim b = new Claim(null);
+        // Set the dates for 2 dates
+        a.getStartDate(1);
+        b.getStartDate(2);
+        // Create the controller, add the claims to the controller
+        ClaimListController test = new ClaimListController();
+        test.add(b);
+        test.add(a);
+        assertTrue("not sorted",test.get(0).getStartDate()<=test.get(1).getStartDate());
+    }
+
 ##### View List Submitted Claim
 |||
 |----:|-----|
@@ -954,6 +1002,21 @@ The following use cases are edited by Di Meng
 1|approver select the claim and hit it|
 2| system jumps into the claim information view|
 |Exceptions|	User does not send any claim and system do nothing.|
+
+<!-- Use Case 08.03.01 -->
+<a name="08.03.01"></a> 
+##### UC 08.03.01 & US 08.04.01 Test Cases:
+    //US08.03.01 & US08.04.01  approver can see the details of submitted claims
+    public void SubmittedClaimDetailsTest() {
+        ApproverClaimListActivity activity = getActivity();
+        ListView view = (ListView) activity.findViewById(R.id.claimlistview);
+        ViewAsserts.assertOnScreen(activity.getWindow().getDecorView(),view);
+        ClaimList test = new ClaimList();
+        Item item = new Item("car",2012,"transpotation","USD",20000);
+        Claim claim = new Claim(item);
+        assertTrue("expense is not in claim",claim.contains(item));
+    }
+
 ##### List Items of Submitted Claim
 |||
 |----:|-----|
@@ -968,11 +1031,12 @@ The following use cases are edited by Di Meng
 1| approver hit selected claim|
 2|system display the item within claim with its information|
 |Exceptions|	There is no expense in the claim and system do nothing|
+
 ##### View Photo of Submitted Claim
 |||
 |----:|-----|
 |Use Case Name|	View Photo of Submitted Claim|
-|User Stories|	US08.05.01|
+|User Stories|US08.05.01|
 |Participating Actors|	approver|
 |Goal|	Allow approver view any attached photographic receipt for an expense item|
 |Trigger|	Approver hit view photo button|
@@ -982,6 +1046,18 @@ The following use cases are edited by Di Meng
 1| approver hit button of see photo|
 2| system diplay the see photo view|
 |Exceptions|There is no photo within the expense and system do nothing|
+
+<!-- Use Case 08.05.01 -->
+<a name="08.05.01"></a> 
+##### UC 08.05.01 Test Cases:
+    public void VeiwPhotoTest() {
+        ApproverClaimListActivity activity = getActivity();
+        ImageButton view = (Button) activity.findViewById(R.id.photograph);
+        ViewAsserts.assertOnScreen(activity.getWindow().getDecorView(),view);
+        assertNotNull("not empty",view.getDrawable());
+        assertTrue(View.VISIBLE == view.getVisibility());
+    }
+
 ##### Add comment
 |||
 |----:|-----|
@@ -996,6 +1072,40 @@ The following use cases are edited by Di Meng
 1|approver hit add comment button|
 2|approver write comments for claims|
 3|approver hit done button and system return to claim list|
+
+<!-- Use Case 08.06.01 -->
+<a name="08.06.01"></a> 
+##### UC 08.06.01 Test Cases:
+    //US08.01.01 & US08.06.01
+    public void SubmittedClaimsTest() {
+        // init the controller
+        ClaimListController list = new ClaimListController();
+        // set all values
+        Claim claim = new Claim();
+        claim.getStartDate(20121212);
+        claim.getEndDate(20130101);
+        claim.getStatus("submit");
+        claim.getName("approver test");
+        claim.addDestination("Beijing");
+        claim.getCurrency("EUR");
+        claim.getCost(1000);
+        claim.addComment("test comment");
+        ClaimListController test_con = new ClaimListController();
+        test_con.add(claim);
+        Claim output = list.get(0);
+		
+        // do the test
+        assertEquals("start date not same",claim.getStartDate(0),output.getStartDate(0));
+        assertEquals("end date not same",claim.getEndDate(0),output.getEndDate(0));
+        assertEquals("status not same",claim.getStatus,output.getStatus(null));
+        assertEquals("name not same",claim.getName,output.getName);
+        assertEquals("destination not same",claim.getDestination,output.getDestination());
+        assertEquals("total not same",claim.getCurrency(),output.getCurrency());
+        assertEquals("currency not same",claim.getCurrency(),output.getCurrency());
+        assertEquals("cost not same",claim.getCost(0),output.getCost(0));
+        assertEquals("comment not equal","hello world",claim.getComment());
+    }
+
 ##### Return Claim
 |||
 |----:|-----|
@@ -1010,6 +1120,19 @@ User Stories|	US08.07.01|
 1|approver hit return claim button for selected claim|
 2|system sent the message to user|
 3|User receive the claim with returned status and approver’s name and comments|
+
+<!-- Use Case 08.07.01 -->
+<a name="08.07.01"></a> 
+##### UC 08.07.01 & UC 08.08.01 Test Cases:
+    //US08.07.01 & US08.08.01 approver return or approve claims and display his name so that user can see its status and name
+    public void ReturnClaimTest() {
+        Claim claim = new Claim(null);
+        claim.getStatus("returned");
+        claim.getApprover("test approver");
+        AssertTrue("approvers don't match",claim.getApprover("Leon"),"test approver");
+        AssertTrue("claim is not returned",claim.getStatus("submitted"),"returned");	
+    }
+
 ##### Approve Claim
 |||
 |----:|-----|
@@ -1038,8 +1161,7 @@ User Stories|	US08.09.01|
 1|user has both claimant and approver in the same account and log in as claimant|
 2|user try to approve a claim|
 3|system did nothing change and give warning to user|
-[test code for case 09]
-(https://github.com/CMPUT301W15T16/Comput-301GroupProject/blob/master/AppTest/src/com/example/team16app/test/Case9Test.java)
+
 ##### Approve Claim
 |||
 |----:|-----|
@@ -1055,3 +1177,38 @@ User Stories|	US08.09.01|
 2| system push the claims and itmes with all information to approver|
 3| the status of the submitted claim will be cancelled|
 |Exceptions|	There is no claims in the claim list|
+
+<!-- Use Case 09.01.01 -->
+<a name="09.01.01"></a> 
+##### UC 09.01.01 & UC 08.08.01 Test Cases:
+    public class Case9Test extends TestCase {
+        ClaimListController list = new ClaimListController();
+        // set all values
+        Claim claim = new Claim();
+        claim.getStartDate(20121212);
+        claim.getEndDate(20130101);
+        claim.getStatus("submit");
+        claim.getName("approver test");
+        claim.addDestination("Beijing");
+        claim.getCurrency("EUR");
+        claim.getCost(1000);
+        claim.addComment("test comment");
+        ClaimListController test_con = new ClaimListController();
+        test_con.add(claim);
+        Claim output = list.get(0);
+
+        public void OffLineTest()
+        {
+            boolean x = isNetworkAvailable();
+            if(x == true)S
+            {
+                assertEquals("claim not equals",claim,output);
+            }
+        }
+        // check if the internet is Available
+        private boolean isNetworkAvailable() {
+            ConnectivityManager connectivityManager = (ConnectivityManager) getSystemService(Context.CONNECTIVITY_SERVICE);
+            NetworkInfo activeNetworkInfo = connectivityManager.getActiveNetworkInfo();
+            return activeNetworkInfo != null && activeNetworkInfo.isConnected();
+        }
+    }
