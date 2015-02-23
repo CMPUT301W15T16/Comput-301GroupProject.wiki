@@ -802,6 +802,49 @@ The following use cases are edited by Di Meng
 1|user hit the submit button|
 2| if claims missing information system send warning to it and ask if he still wants to send it|
 3| the claims sent to approver and waiting for approve|	
+
+<!-- Use Case 07.01.01 -->
+<a name="07.01.01"></a> 
+##### UC 07.01.01 Test Cases:
+    public void submitExpenseTest() {
+        //assuming Claim claim already has values in it
+        claim.submit();
+        claim.disableEdit();
+        claim.setCurrentStatus("Submitted");
+		
+        assertTrue("Status not equal to submitted", claim.getCurrentStatus == "Submitted");
+        assertFalse("Changes can still be made", findViewById() instanceof EditText);
+        }
+        /*This code below is adapted from http://developer.android.com/guide/topics/ui/controls/text.html*/
+        EditText editText = (EditText) findViewById(R.id.search);
+        editText.setOnEditorActionListener(new OnEditorActionListener() {
+            @Override
+            public boolean onEditorAction(TextView v, int actionId, KeyEvent event) {
+                boolean handled = false;
+                if (actionId == EditorInfo.IME_ACTION_SUBMIT) {
+                    disableEdit(); /*check this page for view only text: 
+                    http://developer.android.com/reference/android/widget/TextView.html */
+                    handled = true;
+                }
+                return handled;
+            }
+        });
+
+        //US07.02.01
+        public void missingValuesTest() {
+            if (submit == true){
+                for (int i = 0; i < expenseList.size; i++){
+                    if (expenseList.getItem(i) == null){
+                        Toast.makeText(this, "Missing values!", Toast.LENGTH_LONG).show();
+                    }
+                }
+            }
+			
+            for (int i = 0; i < expenseList.size; i++){
+                assertNotNull("There is an item in expenseList that is null", getItem(i));
+            }
+        }
+
 ##### Re-edit Returned Claim
 |||
 |----:|-----|
@@ -815,6 +858,19 @@ The following use cases are edited by Di Meng
 |Basic Flow|
 1|user receive the claim with status of returned|
 2|user is able to re-edit the returned claim|	
+
+<!-- Use Case 07.03.01 -->
+<a name="07.03.01"></a> 
+##### UC 07.03.01 Test Cases:
+    public void returnedClaimTest() {
+        if (claim.getApproverStatus == "Return"){
+            claim.setCurrentStatus("Returned");
+        }
+			
+        assertTrue("Claim status is not equal to approver's updated status", claim.getCurrentStatus.equals(claim.getApproverStatus));
+        assertTrue("Changes can still not be made", findViewById() instanceof EditText);
+    }
+
 ##### No-edit Approved Claim
 |||
 |----:|-----|
@@ -826,6 +882,19 @@ The following use cases are edited by Di Meng
 |Precondition	|Claims have status of approved|01|
 |Postcondition|	Nothing changes on the approved claims|
 |Basic Flow|	User hit the edit button for approved claims and system sent warning information and did nothing to it|
+
+<!-- Use Case 07.04.01 -->
+<a name="07.04.01"></a> 
+##### UC 07.04.01 Test Cases:
+    public void approvedClaimTest() {
+        if (claim.getApproverStatus == "Approved"){
+            claim.setCurrentStatus("Approved");
+        }
+			
+        assertTrue("Claim status not updated", claim.getCurrentStatus.equals(claim.getApproverStatus));
+        assertFalse("Still editable", findViewById() instanceof EditText);
+    }
+
 ##### View Approver and Comment(s)
 |||
 |----:|-----|
@@ -841,6 +910,21 @@ The following use cases are edited by Di Meng
 2|system display the approverName/Comments view so user can read it|
 [test code for case 08]
 (https://github.com/CMPUT301W15T16/Comput-301GroupProject/blob/master/AppTest/src/com/example/team16app/test/Case8Test.java)
+
+<!-- Use Case 07.05.01 -->
+<a name="07.05.01"></a> 
+##### UC 07.05.01 Test Cases:
+    public void approverCommentsTest() {
+        if (claim.getApproverStatus == "Approved" || claim.getApproverStatus == "Returned"){
+            TextView approverName = (TextView) activity.findViewById(R.id.approverName);
+            TextView approverComments = (TextView) activity.findViewById(R.id.approverComments);
+				
+            assertNotNull("ApproverName",approverName);
+            if (approverComments){
+                assertNotNull("ApproverComments",approverComments);}		
+        }
+    }
+
 ##### View List Submitted Claim
 |||
 |----:|-----|
@@ -860,7 +944,7 @@ The following use cases are edited by Di Meng
 |||
 |----:|-----|
 |Use Case Name|	View Submitted Claim|
-|User Stories	US08.03.01|
+|User Stories|US08.03.01|
 |Participating Actors|	Approver|
 |Goal	|Approver can see the the claimant name, the starting date of travel, the destination(s) of travel, the claim status, total currency amounts, and any approver name|
 |Trigger|	Approver select and hit the claim in the submitted list|
