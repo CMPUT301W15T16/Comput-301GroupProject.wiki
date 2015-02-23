@@ -269,6 +269,9 @@ The following part is edited by Tiancheng Shen until "Submit Claim" use case.
 |Exception|
 1|The claim has been submitted or approved|
 2|The image is above 65536 bytes in size|
+
+[Test Code]
+(https://github.com/CMPUT301W15T16/Comput-301GroupProject/blob/master/AppTest/src/com/example/team16app/test/ExpenseItemReceiptTest.java)
 ##### View the Photo of the Receipt of the Item
 |||
 |----:|-----|
