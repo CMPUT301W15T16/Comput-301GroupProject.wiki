@@ -550,7 +550,7 @@ The following use cases are edited by Di Meng
 |Participating Actors	|user|
 |Goal|	Prevent user from changing the approved claims|
 |Trigger|	Claims are being approved|
-|Precondition	|Claims have status of approved|
+|Precondition	|Claims have status of approved|01|
 |Postcondition|	Nothing changes on the approved claims|
 |Basic Flow|	User hit the edit button for approved claims and system sent warning information and did nothing to it|
 ##### View Approver and Comment(s)
@@ -560,15 +560,12 @@ The following use cases are edited by Di Meng
 |User Stories|	US07.05.01|
 |Participating Actors|	user|
 |Goal|	see the name of the approver and any comment(s) from the approver on a returned or approved claim|
-|Trigger|	User view Approver/Comments button|
+|Trigger|	user click the approved or returned claim to see detail|
 |Precondition|	The claims had been approved or returned by approver|
 |Postcondition	|User see the name of approver and comments|
 |Basic Flow|
 1|user hit the see approver and comments button|
 2|system display the approverName/Comments view so user can read it|
-|Exceptions|
-1|the approver did not leave any comments|
-1.1| system just display the name of approver|
 [test code for case 08]
 (https://github.com/CMPUT301W15T16/Comput-301GroupProject/blob/master/AppTest/src/com/example/team16app/test/Case8Test.java)
 ##### View List Submitted Claim
@@ -577,8 +574,8 @@ The following use cases are edited by Di Meng
 |Use Case Name|	List Submitted Claim|
 |User Stories|	US08.01.01; US08.02.01|
 |Participating Actors|	Approver|
-|Goal|	List the submitted claims(sorted by start date)|
-|Trigger|	Approve received the submited claims|
+|Goal|	List the submitted claims(sorted by start date with ascending order)|
+|Trigger|	approver open app and receive the sbumited claims from claimant|
 |Precondition|	User submit his claims for approving|
 |Postcondition|	Approve can view the submitted cliams(sorted)|
 |Basic Flow|
@@ -634,9 +631,9 @@ The following use cases are edited by Di Meng
 |Use Case Name|	Add comment|
 |User Stories|	US08.06.01|
 |Participating Actors|	approver|
-|Goal|	Add comment to the claim for why he approved or returned the claim|
+|Goal|provide accounting details for a payments|
 |Trigger|	Approver hit the add comment button|
-|Precondition|	Approver have a comment that wants to add |
+|Precondition|	Approver have a comment that wants to add and the claim is not been approved|
 |Postcondition|	Comment have been add to the claim|
 |Basic Flow|
 1|approver hit add comment button|
@@ -648,9 +645,9 @@ The following use cases are edited by Di Meng
 |Use Case Name|	Return Claim|
 User Stories|	US08.07.01|
 |Participating Actors|	approver|
-|Goal|	return a submitted expense claim that was not approved, denoting the claim status as returned and setting approver's name as the approver for the expense claim|
+|Goal|	provide accounting details for a payment|
 |Trigger|	Approver hit returned claim button|
-|Precondition	|Approver have a claim that wants to return|
+|Precondition	|Approver have a claim that wants to return and the claim is not been approved|
 |Postcondition|	User receive the claim with returned status and approver’s name and comments|
 |Basic Flow|
 1|approver hit return claim button for selected claim|
