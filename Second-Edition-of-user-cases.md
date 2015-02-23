@@ -36,6 +36,10 @@ The following part is edited by Tiancheng Shen until "Submit Claim" use case.
 1|Claimant long clicks on a claim|
 2|Device shows details of the claim on screen|
 3|Claimant clicks Back button|
+
+
+[Test Code]
+(https://github.com/CMPUT301W15T16/Comput-301GroupProject/blob/master/AppTest/src/com/example/team16app/test/ClaimTest.java)
 ##### Edit a Claim
 |||
 |----:|-----|
@@ -53,6 +57,10 @@ The following part is edited by Tiancheng Shen until "Submit Claim" use case.
 4|Enter the edit page and update|
 5|Claimant clicks Save button|
 |Exceptions|The claim has been submitted or approved|
+
+
+[Test Code]
+(https://github.com/CMPUT301W15T16/Comput-301GroupProject/blob/master/AppTest/src/com/example/team16app/test/ClaimTest.java)
 ##### Delete a Claim
 |||
 |----:|-----|
