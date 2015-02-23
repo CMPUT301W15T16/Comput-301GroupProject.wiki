@@ -49,6 +49,20 @@ The following use cases are edited by Tiancheng Shen until "Submit Claim" use ca
 
 [Test Code]
 (https://github.com/CMPUT301W15T16/Comput-301GroupProject/blob/master/AppTest/src/com/example/team16app/test/ClaimTest.java)
+
+//US01.03.01
+    public void viewClaimTest() {
+        ClaimActivity activity = claimActivity();
+        TextView claimName = (TextView) activity.findViewById(R.id.ClaimName);
+        TextView startDate = (TextView) activity.findViewById(R.id.StartDate);
+        TextView endDate = (TextView) activity.findViewById(R.id.EndDate);
+        assertNotNull("activity",activity);
+        assertNotNull("ClaimName",claimName);
+        assertNotNull("StartDate",startDate);
+        assertNotNull("EndDate",endDate);
+    }
+
+
 ##### View a Claim with Details
 |||
 |----:|-----|
@@ -67,6 +81,25 @@ The following use cases are edited by Tiancheng Shen until "Submit Claim" use ca
 
 [Test Code]
 (https://github.com/CMPUT301W15T16/Comput-301GroupProject/blob/master/AppTest/src/com/example/team16app/test/ClaimTest.java)
+
+    //US01.04.01
+    public void editClaimTest() {
+        String claimName = "test";
+        Date startDate = new Date(111);
+        Date endDate = new Date(222);
+        String editName ="different";
+        Date diffStart = new Date(333);
+        Date diffEnd = new Date(444);
+        Claim claim = new Claim(claimName, startDate, endDate);
+        claim.setName(editName);
+        claim.setStartDate(diffStart);
+        claim.setEndDate(diffEnd);
+        assertTrue("Name did not change", claimName.equals(claim.getName()));
+        assertTrue("startDate did not change", startDate.equals(claim.getStartDate()));
+        assertTrue("endDate did not change", endDate.equals(claim.getEndDate()));
+    }
+
+
 ##### Edit a Claim
 |||
 |----:|-----|
@@ -88,6 +121,23 @@ The following use cases are edited by Tiancheng Shen until "Submit Claim" use ca
 
 [Test Code]
 (https://github.com/CMPUT301W15T16/Comput-301GroupProject/blob/master/AppTest/src/com/example/team16app/test/ClaimTest.java)
+
+    //US01.05.01
+    public void deleteClaimTest() {
+        String claimName = "test";
+        Date startDate = new Date(111);
+        Date endDate = new Date(222);
+        Claim claim = new Claim(claimName, startDate, endDate);
+        ClaimList claimList = new ClaimList();
+        claimList.addClaim(claim);
+        assertTrue("claim list size isn's big enough",claimList.size() == 1);
+        assertTrue("",claimList.contains(claim));
+        claimList.deleteClaim(claim);
+        assertTrue("claim list size isn't small enough",claimList.size() == 0);
+        assertFalse("Test Claim still contained?",claimList.contains(claim));
+    }
+
+
 ##### Delete a Claim
 |||
 |----:|-----|
@@ -496,6 +546,14 @@ The following use cases are edited by Tiancheng Shen until "Submit Claim" use ca
 
 [Test Code]
 (https://github.com/CMPUT301W15T16/Comput-301GroupProject/blob/master/AppTest/src/com/example/team16app/test/ExpenseItemReceiptTest.java)
+
+    //US06.02.01
+    public void viewReceiptTest(){
+        Item photo = new Item("photo");
+        assertTrue("Photo exist!!",photo.getPhoto() != null);
+    }
+
+
 ##### View the Photo of the Receipt of the Item
 |||
 |----:|-----|
