@@ -681,3 +681,5 @@ User Stories|	US08.08.01|
 1| connect to the internet|
 2| system push the claims and itmes with all information to approver|
 |Exceptions|	There is no claims in the claim list|
+[Test Code]
+(https://github.com/CMPUT301W15T16/Comput-301GroupProject/blob/master/AppTest/src/com/example/team16app/test/Case9Test.java)
