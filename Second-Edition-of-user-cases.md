@@ -160,7 +160,7 @@ The following part is edited by Tiancheng Shen until "Submit Claim" use case.
 |Use Case Name|Add Item|	
 |User Stories|US04.01.01|
 |Participating Actors|Claimant|
-|Goal|Add an expense item to a claim|
+|Goal|Add an expense item with details to a claim|
 |Trigger|Enter the claim edit page, then click View/Add Expense button, then click Add Expense button|	
 |Precondition|At least one created claim|	
 |Postcondition|Expense items and details have been added to the claim|
@@ -173,42 +173,42 @@ The following part is edited by Tiancheng Shen until "Submit Claim" use case.
 6|Claimant inputs information of an item|
 7|Claimant clicks Update button|
 |Exception|The claim has been submitted or approved|
-##### Add an Expense Item to a Claim
+##### Select a specific category
 |||
 |----:|-----|
-|Use Case Name|Add Item|	
+|Use Case Name|Select Category|	
 |User Stories|US04.02.01|
 |Participating Actors|Claimant|
-|Goal|Add an expense item to a claim|
+|Goal|Select category from the category list|
 |Trigger|Enter the claim edit page, then click View/Add Expense button, then click Add Expense button|	
 |Precondition|At least one created claim|	
-|Postcondition|Expense items and details have been added to the claim|
+|Postcondition|A specific category is selected|
 |Basic Flow|
 1|Claimant long clicks on a claim|
 2|Device shows details of the claim on screen|
 3|Claimant clicks Edit button and enter the edit page|
 4|Claimant clicks View/Add Expense button|
 5|Claimant clicks Add Expense button|
-6|Claimant inputs information of an item|
+6|Claimant selects a category from the category list|
 7|Claimant clicks Update button|
 |Exception|The claim has been submitted or approved|
-##### Add an Expense Item to a Claim
+##### Select a specific currency
 |||
 |----:|-----|
-|Use Case Name|Add Item|	
+|Use Case Name|Select Currency|	
 |User Stories|US04.03.01|
 |Participating Actors|Claimant|
-|Goal|Add an expense item to a claim|
+|Goal|Select currency from the currency list|
 |Trigger|Enter the claim edit page, then click View/Add Expense button, then click Add Expense button|	
 |Precondition|At least one created claim|	
-|Postcondition|Expense items and details have been added to the claim|
+|Postcondition|A specific currency is selected|
 |Basic Flow|
 1|Claimant long clicks on a claim|
 2|Device shows details of the claim on screen|
 3|Claimant clicks Edit button and enter the edit page|
 4|Claimant clicks View/Add Expense button|
 5|Claimant clicks Add Expense button|
-6|Claimant inputs information of an item|
+6|Claimant selects a currency from the currency list|
 7|Claimant clicks Update button|
 |Exception|The claim has been submitted or approved|
 ##### Add an Expense Item to a Claim
