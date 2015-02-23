@@ -5,7 +5,7 @@ The following use cases are edited by Tiancheng Shen until "Submit Claim" use ca
 [Test Code]
 (https://github.com/CMPUT301W15T16/Comput-301GroupProject/blob/master/AppTest/src/com/example/team16app/test/ClaimTest.java)
 
-//US01.01.01
+    //US01.01.01
     public void testClaim() {
         String claimName = "test";
         Date startDate = new Date(111);
@@ -15,6 +15,7 @@ The following use cases are edited by Tiancheng Shen until "Submit Claim" use ca
         assertTrue("Start date is not equal", startDate.equals(claim.getstartDate()));
         assertTrue("End date is not equal", endDate.equals(claim.getendDate()));
     }
+
 ##### Add a Claim
 |||
 |----:|-----|
