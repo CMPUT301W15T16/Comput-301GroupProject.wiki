@@ -427,6 +427,8 @@ The following use cases are edited by Tiancheng Shen until "Submit Claim" use ca
 4|Claimant clicks View/Add Expense button|
 5|Claimant long clicks on an item|
 6|Device shows details of the item on screen|
+[test code]
+(https://github.com/CMPUT301W15T16/Comput-301GroupProject/blob/master/AppTest/src/com/example/team16app/test/Case5Test.java)
 ##### View the Expense Item List with Details
 |||
 |----:|-----|
