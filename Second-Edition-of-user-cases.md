@@ -158,7 +158,64 @@ The following part is edited by Tiancheng Shen until "Submit Claim" use case.
 |||
 |----:|-----|
 |Use Case Name|Add Item|	
-|User Stories|US04.01.01; US04.02.01; US04.03.01; US04.04.01; US04.08.01|
+|User Stories|US04.01.01|
+|Participating Actors|Claimant|
+|Goal|Add an expense item to a claim|
+|Trigger|Enter the claim edit page, then click View/Add Expense button, then click Add Expense button|	
+|Precondition|At least one created claim|	
+|Postcondition|Expense items and details have been added to the claim|
+|Basic Flow|
+1|Claimant long clicks on a claim|
+2|Device shows details of the claim on screen|
+3|Claimant clicks Edit button and enter the edit page|
+4|Claimant clicks View/Add Expense button|
+5|Claimant clicks Add Expense button|
+6|Claimant inputs information of an item|
+7|Claimant clicks Update button|
+|Exception|The claim has been submitted or approved|
+##### Add an Expense Item to a Claim
+|||
+|----:|-----|
+|Use Case Name|Add Item|	
+|User Stories|US04.02.01|
+|Participating Actors|Claimant|
+|Goal|Add an expense item to a claim|
+|Trigger|Enter the claim edit page, then click View/Add Expense button, then click Add Expense button|	
+|Precondition|At least one created claim|	
+|Postcondition|Expense items and details have been added to the claim|
+|Basic Flow|
+1|Claimant long clicks on a claim|
+2|Device shows details of the claim on screen|
+3|Claimant clicks Edit button and enter the edit page|
+4|Claimant clicks View/Add Expense button|
+5|Claimant clicks Add Expense button|
+6|Claimant inputs information of an item|
+7|Claimant clicks Update button|
+|Exception|The claim has been submitted or approved|
+##### Add an Expense Item to a Claim
+|||
+|----:|-----|
+|Use Case Name|Add Item|	
+|User Stories|US04.03.01|
+|Participating Actors|Claimant|
+|Goal|Add an expense item to a claim|
+|Trigger|Enter the claim edit page, then click View/Add Expense button, then click Add Expense button|	
+|Precondition|At least one created claim|	
+|Postcondition|Expense items and details have been added to the claim|
+|Basic Flow|
+1|Claimant long clicks on a claim|
+2|Device shows details of the claim on screen|
+3|Claimant clicks Edit button and enter the edit page|
+4|Claimant clicks View/Add Expense button|
+5|Claimant clicks Add Expense button|
+6|Claimant inputs information of an item|
+7|Claimant clicks Update button|
+|Exception|The claim has been submitted or approved|
+##### Add an Expense Item to a Claim
+|||
+|----:|-----|
+|Use Case Name|Add Item|	
+|User Stories|US04.04.01|
 |Participating Actors|Claimant|
 |Goal|Add an expense item to a claim|
 |Trigger|Enter the claim edit page, then click View/Add Expense button, then click Add Expense button|	
@@ -231,6 +288,25 @@ The following part is edited by Tiancheng Shen until "Submit Claim" use case.
 6|Device shows details of the item on screen|
 7|Claimant clicks Edit button|
 8|Claimant clicks Delete button|
+|Exception|The claim has been submitted or approved|
+##### Add an Expense Item to a Claim
+|||
+|----:|-----|
+|Use Case Name|Add Item|	
+|User Stories|US04.08.01|
+|Participating Actors|Claimant|
+|Goal|Add an expense item to a claim|
+|Trigger|Enter the claim edit page, then click View/Add Expense button, then click Add Expense button|	
+|Precondition|At least one created claim|	
+|Postcondition|Expense items and details have been added to the claim|
+|Basic Flow|
+1|Claimant long clicks on a claim|
+2|Device shows details of the claim on screen|
+3|Claimant clicks Edit button and enter the edit page|
+4|Claimant clicks View/Add Expense button|
+5|Claimant clicks Add Expense button|
+6|Claimant inputs information of an item|
+7|Claimant clicks Update button|
 |Exception|The claim has been submitted or approved|
 ##### View the Expense Item List with Details
 |||
