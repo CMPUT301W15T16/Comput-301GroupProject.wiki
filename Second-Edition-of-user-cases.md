@@ -93,9 +93,9 @@ The following use cases are edited by Tiancheng Shen until "Submit Claim" use ca
 3|Claimant clicks the app|
 4|Device shows home page|
 
-<!-- Use Case 02.01.01 -->
-<a name="02.01.01"></a> 
-##### UC 02.01.01 Test Cases:
+<!-- Use Case 01.06.01 -->
+<a name="01.06.01"></a> 
+##### UC 01.06.01 Test Cases:
     //Edited by Tiancheng Shen
     public void SaveClaimTest(){
         Activity activity = getActivity();
@@ -177,6 +177,18 @@ The following use cases are edited by Tiancheng Shen until "Submit Claim" use ca
 5|Claimant clicks Add Tag button|
 6|Claimant inputs an alphanumeric tag|
 7|Claimant clicks Save button|
+
+<!-- Use Case 03.01.01 -->
+<a name="03.01.01"></a> 
+##### UC 03.01.01 Test Cases:
+    //Edited by Tiancheng Shen
+    public void AddTagTest() {
+        TagList taglist = new TagList();
+        String Tag = "A";
+        taglist.addTag(Tag);
+        assertTrue("Tag added", Tag.equals(taglist.getTag()));
+    }
+
 ##### Manage Tags for A Claim
 |||
 |----:|-----|
@@ -194,6 +206,27 @@ The following use cases are edited by Tiancheng Shen until "Submit Claim" use ca
 4|Claimant clicks Manage Tag button|
 5|Claimant chooses the function he wants|
 6|Claimant clicks Save button|
+
+<!-- Use Case 03.02.01 -->
+<a name="03.02.01"></a> 
+##### UC 03.02.01 Test Cases:
+    //Edited by Tiancheng Shen
+    public void ManageTagTest() {
+        TagList taglist = new TagList;
+        // rename tag
+        String Tag1 = "B";
+        String Tag2 = "C";
+        taglist.addTag(Tag1);
+        taglist.renameTag(Tag1,Tag2);
+        assertFalse("Old tag deleted", Tag1.equals(taglist.getTag()));
+        assertTrue("Tag renamed", Tag2.equals(taglist.getTag()));
+        // delete tag 
+        String Tag3 = "C";
+        taglist.addTag(Tag3);
+        taglist.deleteTag(Tag3);
+        assertFalse("Tag deleted", Tag3.equals(taglist.getTag()));
+    }
+
 ##### Filter the List of Claims by Tags
 |||
 |----:|-----|
@@ -207,6 +240,26 @@ The following use cases are edited by Tiancheng Shen until "Submit Claim" use ca
 |Basic Flow|
 1|Claimant selects a tag from tag list|
 2|Claimant clicks on Search by Tags button|
+
+<!-- Use Case 03.03.01 -->
+<a name="03.03.01"></a> 
+##### UC 03.03.01 Test Cases:
+    //Edited by Tiancheng Shen
+    public void FilterByTagTest(){
+        TagList taglist = new TagList();
+        Claim claim = new Claim();
+        ClaimList claimlist = new ClaimList();
+        taglist.addTag("D");S
+        String filter = "D";
+        int tagCount = taglist.getTagCount();
+        for (int i=0; i<tagCount; i++){
+            if (filter==taglist.getTagPosition(i)){
+                claimlist.add(claim);
+            }
+        }
+        assertTrue("Filter works", claim.equal(claimlist.getClaim()));
+    }
+
 ##### Add an Expense Item to a Claim
 |||
 |----:|-----|
@@ -431,6 +484,17 @@ The following use cases are edited by Tiancheng Shen until "Submit Claim" use ca
 6|Claimant clicks Edit button and enter the item edit page|
 7|Claimant clicks Delete Photo button|
 |Exception|The claim has been submitted or approved|
+
+<!-- Use Case 06.03.01 -->
+<a name="06.03.01"></a> 
+##### UC 06.03.01 Test Cases:
+    //Edited by Tiancheng Shen
+    public void DeletePhotoTest(){
+        Item photo = new Item("A");
+        photo.addPhoto();
+        photo.deletePhoto();
+        assertFalse("Photo deleted", photo.getPhoto().equals("A"));
+    }
 
 The following use cases are edited by Di Meng
 
