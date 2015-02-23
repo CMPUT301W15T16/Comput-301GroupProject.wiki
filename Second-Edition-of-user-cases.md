@@ -173,7 +173,7 @@ The following part is edited by Tiancheng Shen until "Submit Claim" use case.
 6|Claimant inputs information of an item|
 7|Claimant clicks Update button|
 |Exception|The claim has been submitted or approved|
-##### Select a specific category
+##### Select a Specific Category
 |||
 |----:|-----|
 |Use Case Name|Select Category|	
@@ -192,7 +192,7 @@ The following part is edited by Tiancheng Shen until "Submit Claim" use case.
 6|Claimant selects a category from the category list|
 7|Claimant clicks Update button|
 |Exception|The claim has been submitted or approved|
-##### Select a specific currency
+##### Select a Specific Currency
 |||
 |----:|-----|
 |Use Case Name|Select Currency|	
@@ -211,23 +211,23 @@ The following part is edited by Tiancheng Shen until "Submit Claim" use case.
 6|Claimant selects a currency from the currency list|
 7|Claimant clicks Update button|
 |Exception|The claim has been submitted or approved|
-##### Add an Expense Item to a Claim
+##### Add a Flag to an Expense Item
 |||
 |----:|-----|
-|Use Case Name|Add Item|	
+|Use Case Name|Add Flag|	
 |User Stories|US04.04.01|
 |Participating Actors|Claimant|
-|Goal|Add an expense item to a claim|
-|Trigger|Enter the claim edit page, then click View/Add Expense button, then click Add Expense button|	
-|Precondition|At least one created claim|	
-|Postcondition|Expense items and details have been added to the claim|
+|Goal|Add a flag to an expense item with an incompleteness indicator|
+|Trigger|Enter the claim edit page, then click View/Add Expense button, then click Add Expense button,there is an AddFlag button|	
+|Precondition|A claim with At least one expense item|	
+|Postcondition|A flag is added to an expense item to indicate incompleteness|
 |Basic Flow|
 1|Claimant long clicks on a claim|
 2|Device shows details of the claim on screen|
 3|Claimant clicks Edit button and enter the edit page|
 4|Claimant clicks View/Add Expense button|
 5|Claimant clicks Add Expense button|
-6|Claimant inputs information of an item|
+6|Claimant clicks AddFlag button|
 7|Claimant clicks Update button|
 |Exception|The claim has been submitted or approved|
 ##### View an Expense Item with Details
