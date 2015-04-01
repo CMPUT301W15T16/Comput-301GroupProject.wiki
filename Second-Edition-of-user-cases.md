@@ -188,6 +188,23 @@ The following use cases are edited by Tiancheng Shen until "Submit Claim" use ca
         assertEquals("Reason saved", claim.getReason(), "C");
     }
 
+##### Attach a Geolocation to a Destination
+|||
+|----:|-----|
+|Use Case Name|Attach Geolocation|	
+|User Stories|US01.07.01|
+|Participating Actors|Claimant|
+|Goal|Attach a geolocation|
+|Trigger|Enter the edit page, then click attach geo button|	
+|Precondition|At least one created claim, which is not submitted or approved|	
+|Postcondition|The geolocation has been added to the destination|
+|Basic Flow|
+1|Claimant long clicks on a claim|
+2|Device shows details of the claim on screen|
+3|Claimant clicks Edit button and enter the edit page|
+4|Claimant clicks Attach Geo button|
+|Exceptions|The claim has been submitted or approved|
+
 ##### View the Claim List
 |||
 |----:|-----|
@@ -247,6 +264,21 @@ The following use cases are edited by Tiancheng Shen until "Submit Claim" use ca
             }
         }
     }
+
+##### Claim Color Code by the Distance
+|||
+|----:|-----|
+|Use Case Name|Claim Color|	
+|User Stories|US02.03.01|
+|Participating Actors|Claimant|
+|Goal|Claims for distant travel can be distinguished from claims for nearby travel|
+|Trigger|After log on and there is at least one claim|	
+|Precondition|At least one created claim|	
+|Postcondition|The list of expense claims have each claim color code by the distance of its first destination geolocation to my home geolocation|
+|Basic Flow|
+1|Claimant logs on|
+2|Claimant has at least one claim|
+3|Claim list has different color code|
 
 ##### Add A Tag for A Claim
 |||
@@ -654,7 +686,26 @@ The following use cases are edited by Tiancheng Shen until "Submit Claim" use ca
 //to see if it is work  
 //Specified operation in story board  
 
-
+##### Attach a Geolocation to an Expense Item
+|||
+|----:|-----|
+|Use Case Name|Attach Geolocation (Item)|	
+|User Stories|US04.09.01|
+|Participating Actors|Claimant|
+|Goal|Record where an expense was incurred|
+|Trigger|Long click on an expense item, then click Edit button, then click Attach Geo button|	
+|Precondition|At least one created item|	
+|Postcondition|A geolocation has been attached to an expense item|
+|Basic Flow|
+1|Claimant long clicks on a claim|
+2|Device shows details of the claim on screen|
+3|Claimant clicks Edit button and enter the edit page|
+4|Claimant clicks View/Add Expense button|
+5|Claimant long clicks on an item|
+6|Device shows details of the item on screen|
+7|Claimant clicks Edit button|
+8|Claimant clicks Attach Geo button|
+|Exception|The claim has been submitted or approved|  
 
 ##### View the Expense Item List with Details
 |||
@@ -916,7 +967,7 @@ The following use cases are edited by Di Meng
 |Use Case Name|	View Approver and Comment(s)|
 |User Stories|	US07.05.01|
 |Participating Actors|	user|
-|Goal|	see the name of the approver and any comment(s) from the approver on a returned or approved claim|
+|Goal|	see the name of the approver and any comment(s) from the approver on a returned or approved claim sorted by date|
 |Trigger|	user click the approved or returned claim to see detail|
 |Precondition|	The claims had been approved or returned by approver|
 |Postcondition	|User see the name of approver and comments|
@@ -1227,3 +1278,50 @@ User Stories|	US08.09.01|
             return activeNetworkInfo != null && activeNetworkInfo.isConnected();
         }
     }
+
+##### Set Home Geolocation
+|||
+|----:|-----|
+|Use Case Name|Set Home Geolocation|
+|User Stories|US10.01.01|
+|Participating Actors|claimant|
+|Goal|Set user's home geolocation|
+|Trigger|Click GPS Setting on the upper right corner|
+|Precondition|Claimant log on|
+|Postcondition|Home geolocation has been setted|
+|Basic Flow|
+1|Claimant log on|
+2|Click GPS Setting on the upper right corner|
+3|Click Home Geolocation Setting button|
+4|Set geolocation|
+
+##### Specify a Geolocation
+|||
+|----:|-----|
+|Use Case Name|Specify a Geolocation|
+|User Stories|US10.02.01|
+|Participating Actors|claimant|
+|Goal|Specify a geolocation assisted by my mobile device or manually using a map|
+|Trigger|Click GPS Setting on the upper right corner, then click Open Map|
+|Precondition|Claimant log on|
+|Postcondition|Specify a geolocation or manually using a map working fine|
+|Basic Flow|
+1|Claimant log on|
+2|Click GPS Setting on the upper right corner|
+3|Click Open Map button|
+
+##### View Attached Geolocation
+|||
+|----:|-----|
+|Use Case Name|View Attached Geolocation|
+|User Stories|US10.03.01|
+|Participating Actors|claimant|
+|Goal|View attached geolocation using a map|
+|Trigger|Click GPS Setting on the upper right corner, then click Open Map, then click show attached geolocation|
+|Precondition|Claimant log on|
+|Postcondition|Attached geolocation showed on the map|
+|Basic Flow|
+1|Claimant log on|
+2|Click GPS Setting on the upper right corner|
+3|Click Open Map button|
+4|Click Show Attached Geolocation button|
