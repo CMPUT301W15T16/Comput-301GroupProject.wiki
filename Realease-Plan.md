@@ -6,7 +6,7 @@ The plan is to have a running Travel Expense application specifically focusing o
 ## Release plan
 ![Project Release Plan](https://raw.githubusercontent.com/CMPUT301W15T16/Comput-301GroupProject/master/doc/ReleasePlanImage.png)
 ![Updated Project Release Plan](https://raw.githubusercontent.com/CMPUT301W15T16/Comput-301GroupProject/master/doc/UpdatedReleasePlan.png)
-
+![Latest Version Project Release Plan](https://raw.githubusercontent.com/CMPUT301W15T16/Comput-301GroupProject/master/doc/ReleasePlanApril7.png)
 
 
 
