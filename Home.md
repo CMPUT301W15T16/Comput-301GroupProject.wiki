@@ -12,4 +12,3 @@ Welcome to the Comput-301GroupProject Team 16 wiki!
 <br/>
 [Glossary](https://github.com/CMPUT301W15T16/Comput-301GroupProject/wiki/Glossary)
 <br/>
-[Video Demo](https://www.youtube.com/watch?v=1QsE3ETq_nQ)
